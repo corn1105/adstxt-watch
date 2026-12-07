@@ -1,168 +1,208 @@
-# ads.txt watch: 2026-11-30 compared with 2026-11-23
+# ads.txt watch: 2026-12-07 compared with 2026-11-30
 
-Publishers read OK: 62 of 64. Exchange sellers.json read OK: 40 of 43. Compared on the 61 publishers and 40 exchanges that read OK in both runs, so download errors never count as losses.
+Publishers read OK: 62 of 64. Exchange sellers.json read OK: 38 of 43. Compared on the 62 publishers and 38 exchanges that read OK in both runs, so download errors never count as losses.
 
 ## Ad-tech companies that lost publishers
 
-_None this run._
+| ad system | publishers before | after | lost |
+|---|---|---|---|
+| mediafuse.com | 7 | 6 | reuters.com |
 
 
 ## Intermediaries gone from every exchange we read
 
 | name | domain | exchanges before | dropped from |
 |---|---|---|---|
-| ADVFN PLC | advfn.com | 2 | appnexus.com, xandr.com |
-| Algo Media Ltd | algomedia.tech | 1 | ogury.com |
-| Arcaneflow LTD | arcaneflow.com | 1 | onetag.com |
-| BlueX Video (oRTB) | bluexads.ai | 1 | pubmatic.com |
-| Cosmose | cosmo.co | 1 | ogury.com |
-| EMX | emxdigital.com | 2 | appnexus.com, xandr.com |
-| ETUS MEDIA DIGITAL LTDA | etus.com.br | 2 | appnexus.com, xandr.com |
-| Flightradar24 AB | flightradar24.com | 1 | media.net |
-| Cool Games Publishing B.V. | girlgames.com | 2 | appnexus.com, xandr.com |
-| OXOM | iconosquare.com | 1 | rubiconproject.com |
-| Impresa Publishing SA | impresa.pt | 2 | appnexus.com, xandr.com |
-| Kineton s.r.l | kineton.it | 1 | freewheel.tv |
-| Primia Digital | latamdigital.com | 2 | appnexus.com, xandr.com |
-| MAGICBID LLC | - | 1 | video.unrulymedia.com |
-| NBCu LATAM | nbculatam.com | 1 | freewheel.tv |
-| Audience Solutions S.A. | netsprint.eu | 2 | appnexus.com, xandr.com |
-| OBYR LTD | obyr.co | 1 | rubiconproject.com |
-| Sky Media | skymedia.co.uk | 1 | video.unrulymedia.com |
-| Taptica International Ltd. | taptica.com | 2 | appnexus.com, xandr.com |
-| The Hindu Group of Publishing | thehindu.com | 1 | inmobi.com |
-| ADME (CY) LTD | thesoul.group | 1 | ogury.com |
-| WebAds UK | webads.co.uk | 2 | appnexus.com, xandr.com |
+| ARIGATO Corporation | 39mag.thankyu.co.jp | 1 | media.net |
+| AD+R | adrmediacompany.com.br | 1 | improvedigital.com |
+| Adstacking MP | adstacking.mp1.com | 1 | media.net |
+| Advista AS | advista.no | 1 | improvedigital.com |
+| Al Jazeera | aljazeera.com | 1 | media.net |
+| Applinear | applinear.com | 1 | media.net |
+| Auramedia | auramedia.ad | 1 | video.unrulymedia.com |
+| Benesse Corporation | benesse.ne.jp | 1 | media.net |
+| Camico LLC | camico.io | 1 | seedtag.com |
+| Carbonatix | carbonbatix.com | 1 | triplelift.com |
+| Colo IP Networks, LLC | coloip.com | 2 | appnexus.com, xandr.com |
+| Sistema Roriz de Comunicacao LTDA | concursosnobrasil.com | 1 | media.net |
+| Quick, Inc. | corporate.quick.co.jp | 1 | media.net |
+| Gday Advertising | cosmosmagazine.com | 1 | media.net |
+| Duplex Technologies Inc. | duplex.com | 2 | appnexus.com, xandr.com |
+| SST Groupe Media | econostrum.info | 1 | seedtag.com |
+| Jun Group | hyprmx.com | 1 | media.net |
+| Enhance Inc. | kakaku.com | 1 | media.net |
+| Kleinanzeigen | kleinanzeigen.de | 1 | media.net |
+| kotsu-times sha | kotsu-times.jp | 1 | media.net |
+| Launch Media Solutions, LLC | launchpotato.com | 1 | media.net |
+| MangoX | mangox.io | 1 | media.net |
+| Maticway Media PTE Ltd | maticway.com | 1 | media.net |
+| Mediahuis | mediahuis.be | 1 | seedtag.com |
+| Aditude Direct | - | 1 | amxrtb.com |
+| Africa Channel | - | 2 | sharethrough.com, smartadserver.com |
+| Enhance Inc. | nifty.com | 1 | media.net |
+| NIKKAN SPORTS NEWS Inc. | nikkansports.com | 1 | media.net |
+| Origin Media, Inc. | originmedia.com | 1 | seedtag.com |
+| Pinpoll GmbH | pinpoll.com | 1 | rubiconproject.com |
+| Pubcircle (Axis Corp. Ltd) | pubcircle.ai | 1 | media.net |
+| Pubstack | pubstack.com | 1 | amxrtb.com |
+| Power Ads | pwr-ads.com | 1 | triplelift.com |
+| Ediciones RBA | rbapubliventas.com | 1 | media.net |
+| Rocking.gr | rocking.gr | 1 | onetag.com |
+| Shogakukan Inc. | shogakukan.co.jp | 1 | media.net |
+| Social Game Media LLC | socialgamemedia.com | 2 | appnexus.com, xandr.com |
+| Media Tradecraft Sporcle, Inc | sporcle.com | 1 | media.net |
+| TAGADAMEDIA | tagadamedia.com | 1 | seedtag.com |
+| DRA Derya Aksu | testseite.de | 1 | ogury.com |
+| Ardent Group | theardent.group | 1 | media.net |
+| TronTV | tron.network | 1 | onetag.com |
+| Collective Exchange (UK) | uk.collective.com | 2 | appnexus.com, xandr.com |
+| cloudren.net | usaheaven.com | 1 | seedtag.com |
+| VimayX | vimay.group | 1 | media.net |
+| windowsighttest | windowsight.com | 2 | sharethrough.com, smartadserver.com |
 
 
 ## Intermediaries dropped by some exchanges
 
 | name | domain | exchanges before | after | dropped from |
 |---|---|---|---|---|
-| Net Addiction | netaddiction.it | 16 | 13 | criteo.com, ogury.com, themediagrid.com |
-| Thunder PTE | thunder-monetize.com | 23 | 20 | onetag.com, video.unrulymedia.com, yieldmo.com |
-| 365 Fitness Hub | 365fitnesshub.tv | 6 | 4 | appnexus.com, xandr.com |
-| Digital Solution International Company Limited | ad360.live | 4 | 2 | appnexus.com, xandr.com |
-| ADOP INDONESIA - KR | adop.cc | 6 | 4 | appnexus.com, xandr.com |
-| Arbigo | arbigo.com | 3 | 1 | appnexus.com, xandr.com |
-| Arkana K.K. | arkana.co.jp | 4 | 2 | appnexus.com, xandr.com |
-| ToneFuse, LLC | bandsintown.com | 4 | 2 | appnexus.com, xandr.com |
-| bluTonic, Inc. | blutonic.com | 9 | 7 | appnexus.com, xandr.com |
-| EMX Digital, LLC | brealtime.com | 3 | 1 | appnexus.com, xandr.com |
-| BridgeUpp- ORTB | bridgeupp.com | 6 | 4 | appnexus.com, xandr.com |
-| Fandoom LLC DBA Community Hired | communityhired.com | 7 | 5 | appnexus.com, xandr.com |
-| Delivery Media S.L | deliverymedia.es | 8 | 6 | appnexus.com, xandr.com |
-| Enthusiast Gaming | enthusiastgaming.com | 12 | 10 | appnexus.com, xandr.com |
-| Hispanic Exchange | hispanicexchange.com | 6 | 4 | appnexus.com, xandr.com |
-| MoPub | mopub.com | 3 | 1 | appnexus.com, xandr.com |
-| Prequel | prequel.tv | 10 | 8 | appnexus.com, xandr.com |
-| Qortex | qortex.ai | 6 | 4 | appnexus.com, xandr.com |
-| RS INTERNET PAZARLAMA A.S. | reklamstore.com | 5 | 3 | appnexus.com, xandr.com |
-| Jetlaging S.L. | revenuemaker.es | 16 | 14 | appnexus.com, xandr.com |
-| Roxot LLC | roxot.com | 4 | 2 | appnexus.com, xandr.com |
-| Antengo Inc. | sellwild.com | 13 | 11 | appnexus.com, xandr.com |
-| Sharethrough, Inc | sharethrough.com | 8 | 6 | appnexus.com, xandr.com |
-| Supership Inc. | supership.jp | 3 | 1 | appnexus.com, xandr.com |
-| Trion Interactive | trioninteractive.com | 5 | 3 | appnexus.com, xandr.com |
-| Kargo Global LLC | videobyte.com | 6 | 4 | appnexus.com, xandr.com |
-| Axis Marketplace | axis-marketplace.com | 12 | 11 | onetag.com |
-| FireArc Technologies Ltd | carambo.la | 9 | 8 | openx.com |
-| DistroScale, Inc. | distroscale.com | 8 | 7 | rubiconproject.com |
-| Get Media MX | getmediamx.com | 6 | 5 | rubiconproject.com |
-| IncrementX | incrementx.com | 4 | 3 | onetag.com |
-| METAX SOFTWARE PTE. LTD. | metaxsoft.com | 10 | 9 | loopme.com |
-| Pro MobiTech Technologies LTD | mobitech.io | 6 | 5 | media.net |
-| Playdigo Inc. | playdigo.com | 21 | 20 | inmobi.com |
-| Prensa Iberica | prensaiberica.es | 6 | 5 | ogury.com |
-| Auth Consulting Limited t/a Shinka | shinka.io | 11 | 10 | media.net |
-| Streamlyn Media [HB] | streamlyn.com | 6 | 5 | onetag.com |
-| ToLocal BV | tolocal.nl | 4 | 3 | rubiconproject.com |
-| Venatus Media [HB] | venatus.com | 28 | 27 | ogury.com |
-| Waardex App | waardex.com | 7 | 6 | onetag.com |
-| Winvid TV | winvid.tv | 5 | 4 | onetag.com |
+| Filmzie,a.s. | safex.tv | 7 | 4 | appnexus.com, seedtag.com, xandr.com |
+| adgagedemo | adgage.es | 4 | 2 | appnexus.com, xandr.com |
+| Adrenalead | aleadinfo.com | 7 | 5 | appnexus.com, xandr.com |
+| CastifyLtd | castify.ai | 14 | 12 | media.net, rubiconproject.com |
+| B3 Connect LLC., DBA Fanserv | fanserv.com | 12 | 10 | appnexus.com, xandr.com |
+| netpointmediagmbh | netpoint-media.de | 12 | 10 | appnexus.com, xandr.com |
+| Softonic | softonic.com | 10 | 8 | appnexus.com, xandr.com |
+| Somo Media LLC | unibots.in | 7 | 5 | appnexus.com, xandr.com |
+| Xapads Media Ltd | xapads.com | 19 | 17 | media.net, onetag.com |
+| 360playvid | 360playvid.com | 5 | 4 | media.net |
+| 9dotsmedia | 9dotsmedia.com | 18 | 17 | media.net |
+| AdElement Vast Inc | adelement.com | 10 | 9 | media.net |
+| Adforus Co.,Ltd | adforus.co.kr | 2 | 1 | media.net |
+| Aditude [HB] | aditude.com | 4 | 3 | seedtag.com |
+| WAM Group LTD | admixplay.com | 3 | 2 | media.net |
+| AdRoot Technologies LLC | adroot.io | 3 | 2 | seedtag.com |
+| WMG [HB] | adwmg.com | 19 | 18 | media.net |
+| American Hometown Media, Inc. | americanhometownmedia.com | 9 | 8 | media.net |
+| Anyclip | anyclip.com | 17 | 16 | media.net |
+| Atunwa Digital LLC | atunwadigital.com | 7 | 6 | media.net |
+| Genuin inc | begenuin.com | 5 | 4 | media.net |
+| BetweenX | betweenx.com | 4 | 3 | media.net |
+| Solomid Corporation | blitz.gg | 6 | 5 | rubiconproject.com |
+| INN Partners L.C dba Blox Digital | bloxdigital.com | 8 | 7 | media.net |
+| BluefocusRTBD | bluefocus.com | 2 | 1 | triplelift.com |
+| Brow.si Mobile, ltd. | browsi.com | 4 | 3 | media.net |
+| CereOneMediapteltd | cereone.com | 4 | 3 | rubiconproject.com |
+| Consumable | consumable.com | 15 | 14 | media.net |
+| Cuedart Limited | cuedart.com | 2 | 1 | media.net |
+| BCM International LLC | datacygnal.io | 7 | 6 | media.net |
+| DiDNA | didna.io | 15 | 14 | media.net |
+| Digital Turbine | digitalturbine.com | 9 | 8 | onetag.com |
+| Drift Pixel | driftpixel.ai | 7 | 6 | media.net |
+| Engage Media TV LTD | engagemedia.tv | 4 | 3 | loopme.com |
+| Enthusiast Gaming | enthusiastgaming.com | 10 | 9 | media.net |
+| Escalax | escalax.io | 4 | 3 | media.net |
+| Eye Popper Digital | eyepopperdigital.com | 4 | 3 | media.net |
+| Ezoic | ezoic.ai | 27 | 26 | emxdgt.com |
+| Distractify | fabrik.com | 7 | 6 | media.net |
+| Fandom [OW] | fandom.com | 2 | 1 | media.net |
+| Zillian SA | forebase.com | 7 | 6 | seedtag.com |
+| Frankly Media | franklymedia.com | 9 | 8 | media.net |
+| Contxtful | getreceptiv.com | 4 | 3 | seedtag.com |
+| AddApptr GmbH | gravite.net | 11 | 10 | smaato.com |
+| Impremedia Operating Company, LLC | impremedia.com | 2 | 1 | media.net |
+| Journey | journeymv.com | 20 | 19 | improvedigital.com |
+| Luna Media | lunamedia.io | 15 | 14 | rubiconproject.com |
+| Marktube Group | marktubegroup.com | 3 | 2 | teads.tv |
+| Mediaverse.ai LTD | mediaverse.ai | 13 | 12 | media.net |
+| Mediavine | mediavine.com | 33 | 32 | improvedigital.com |
+| Mission Media | missionmedia.ai | 4 | 3 | media.net |
+| MLion Ads Ltd | mlion.io | 5 | 4 | media.net |
+| Motorik | motorik.io | 6 | 5 | media.net |
+| MPW Enterprises LLC | mpwdigital.com | 6 | 5 | media.net |
+| MyFeature Inc | myfeature.tv | 7 | 6 | media.net |
+| New Dream Global | newdreamglobal.com | 10 | 9 | media.net |
+| Media First Network | newsusadigital.com | 7 | 6 | rubiconproject.com |
+| Next Millennium Media | nextmillennium.com | 2 | 1 | media.net |
+| NextOVP, LLC | nextovp.com | 4 | 3 | seedtag.com |
+| Opera | opera.com | 15 | 14 | media.net |
 
 
 ## New intermediaries
 
 | name | domain | exchanges | added to |
 |---|---|---|---|
-| HongKong Thunder Solution Limited | 5giphpocuu-thunder-monetize.com | 1 | improvedigital.com |
-| HongKong Thunder Solution Limited | a5xqavydbq-thunder-monetize.com | 1 | improvedigital.com |
-| AD+R | adrmediacompany.com.br | 1 | improvedigital.com |
-| Auramedia | auramedia.ad | 1 | video.unrulymedia.com |
-| Vix (vix.com) / Batanga Media Exchange | batanga.com | 2 | appnexus.com, xandr.com |
-| Boutique Audience Network LLC | boutiqueaudience.com | 1 | rubiconproject.com |
-| Discovered USA Inc | discovered.tv | 1 | inmobi.com |
-| Edge Technology Services, Inc | edgemediapartners.com | 1 | media.net |
-| HongKong Thunder Solution Limited | f5ibdm34gq-thunder-monetize.com | 1 | improvedigital.com |
-| HongKong Thunder Solution Limited | fwygfxq7q2-thunder-monetize.com | 1 | improvedigital.com |
-| GDA Digital | gda.com | 1 | rubiconproject.com |
-| Grupa ZPR | grupazpr.pl | 1 | triplelift.com |
-| HongKong Thunder Solution Limited | hyzq7wj5x2-thunder-monetize.com | 1 | improvedigital.com |
-| Knockout Digital LTD | kodigital.io | 2 | appnexus.com, xandr.com |
-| Hong Kong KoyMobi Technology Co., Limited | koymobi.com | 1 | connatix.com |
-| Lola Digital Media LLC | loladigitalmedia.com | 1 | rubiconproject.com |
-| Mediahuis | mediahuis.be | 1 | seedtag.com |
-| Mediahuis Nederland B.V. | mediahuis.nl | 2 | improvedigital.com, teads.tv |
-| HongKong Thunder Solution Limited | mupvl67cut-thunder-monetize.com | 1 | improvedigital.com |
-| Africa Channel | - | 2 | sharethrough.com, smartadserver.com |
-| Bluesea | - | 1 | undertone.com |
-| Genius Sports | - | 2 | sharethrough.com, smartadserver.com |
-| Unity | - | 1 | undertone.com |
-| Netric Sales AB | netricsales.com | 1 | rubiconproject.com |
-| NETSTEL SOFTWARE MARCIN MATUSIAK SPÓŁKA JAWNA | netstel.pl | 1 | richaudience.com |
-| Pandot.tv | pandot.tv | 1 | triplelift.com |
-| Pbnx | pbnx.com | 1 | improvedigital.com |
-| Profenx. | profenx.com | 1 | seedtag.com |
-| Red Media Plus | redmediaplus.co.uk | 1 | seedtag.com |
-| Bramerz | samaa.tv | 1 | rubiconproject.com |
-| Smxads | smxads.com | 1 | improvedigital.com |
-| NBCu LATAM | universalplus.com | 1 | freewheel.tv |
-| HongKong Thunder Solution Limited | vq7uj4vy7h-thunder-monetize.com | 1 | improvedigital.com |
-| HongKong Thunder Solution Limited | wcv6y5naqi-thunder-monetize.com | 1 | improvedigital.com |
-| Woven Womens Network | wovenwomensnetwork.com | 1 | onetag.com |
-| HongKong Thunder Solution Limited | xum7e5wsh7-thunder-monetize.com | 1 | improvedigital.com |
-| HongKong Thunder Solution Limited | xx7abxhlal-thunder-monetize.com | 1 | improvedigital.com |
+| Aditude Direct | aditude-direct.com | 1 | amxrtb.com |
+| algogear | algogear.com | 1 | smaato.com |
+| Apricot Programmatic Solutions | apricotads.io | 1 | triplelift.com |
+| BCN Brand Community Network GmbH | brand-community-network.de | 1 | triplelift.com |
+| CarpenterMedia | carpentermediagroup.com | 2 | sharethrough.com, smartadserver.com |
+| ClearBid Technologies LLC | clearbidtechnologies.com | 1 | improvedigital.com |
+| HATHOR DIGITAL S.L. | elespanol.com | 1 | seedtag.com |
+| Godo Strategies S.L.U. | grupogodo.com | 1 | seedtag.com |
+| JC Programmatic LTD | jcprog.com | 2 | appnexus.com, xandr.com |
+| Infojobs BR | login.infojobs.com.br | 2 | sharethrough.com, smartadserver.com |
+| Love TV Channels SL | lovetvchannels.com | 1 | seedtag.com |
+| MadMass.it | madmass.it | 1 | ogury.com |
+| goTom | - | 2 | sharethrough.com, smartadserver.com |
+| Omnidex | omni-dex.io | 1 | risecodes.com |
+| Panxo Stacks, Inc. | panxo.ai | 1 | loopme.com |
+| Brainy.inc | platform-id.jp | 1 | rubiconproject.com |
+| The Africa Channel, Inc | theafricachannel.com | 1 | triplelift.com |
+| Turkticaret.net | turkticaret.net | 1 | rubiconproject.com |
+| NDTV | whtvr.ai | 1 | pubmatic.com |
 
 
 ## Exchanges whose seller count changed
 
 | exchange | sellers before | after | change |
 |---|---|---|---|
-| smaato.com | 2821 | 2555 | -266 |
-| appnexus.com | 1415 | 1255 | -160 |
-| xandr.com | 1415 | 1255 | -160 |
-| criteo.com | 1707 | 1705 | -2 |
-| themediagrid.com | 1707 | 1705 | -2 |
-| contextweb.com | 35 | 34 | -1 |
-| smartadserver.com | 2738 | 2737 | -1 |
-| amxrtb.com | 635 | 636 | 1 |
-| gumgum.com | 599 | 600 | 1 |
-| lijit.com | 7364 | 7365 | 1 |
-| nativo.com | 980 | 981 | 1 |
-| conversantmedia.com | 1126 | 1128 | 2 |
-| freewheel.tv | 1882 | 1884 | 2 |
-| indexexchange.com | 4049 | 4051 | 2 |
-| media.net | 2850 | 2852 | 2 |
-| teads.tv | 4029 | 4031 | 2 |
-| connatix.com | 1312 | 1315 | 3 |
-| risecodes.com | 359 | 362 | 3 |
-| undertone.com | 140 | 145 | 5 |
-| video.unrulymedia.com | 1611 | 1617 | 6 |
-| onetag.com | 2358 | 2366 | 8 |
-| pubmatic.com | 6542 | 6551 | 9 |
-| seedtag.com | 1171 | 1180 | 9 |
-| richaudience.com | 1415 | 1425 | 10 |
-| inmobi.com | 3237 | 3252 | 15 |
-| triplelift.com | 8013 | 8042 | 29 |
-| rubiconproject.com | 3308 | 3348 | 40 |
-| openx.com | 8134 | 8188 | 54 |
-| loopme.com | 8646 | 8719 | 73 |
-| improvedigital.com | 20127 | 20472 | 345 |
+| media.net | 2852 | 2274 | -578 |
+| smaato.com | 2555 | 2194 | -361 |
+| improvedigital.com | 20472 | 20295 | -177 |
+| seedtag.com | 1180 | 1105 | -75 |
+| appnexus.com | 1255 | 1192 | -63 |
+| xandr.com | 1255 | 1192 | -63 |
+| emxdgt.com | 202 | 186 | -16 |
+| gumgum.com | 600 | 597 | -3 |
+| triplelift.com | 8042 | 8039 | -3 |
+| amxrtb.com | 636 | 637 | 1 |
+| blis.com | 94 | 95 | 1 |
+| freewheel.tv | 1884 | 1885 | 1 |
+| undertone.com | 145 | 146 | 1 |
+| yahoo.com | 364 | 365 | 1 |
+| connatix.com | 1315 | 1317 | 2 |
+| criteo.com | 1705 | 1707 | 2 |
+| indexexchange.com | 4051 | 4053 | 2 |
+| themediagrid.com | 1705 | 1707 | 2 |
+| nativo.com | 981 | 984 | 3 |
+| risecodes.com | 362 | 365 | 3 |
+| teads.tv | 4031 | 4034 | 3 |
+| video.unrulymedia.com | 1617 | 1620 | 3 |
+| onetag.com | 2366 | 2371 | 5 |
+| sharethrough.com | 5240 | 5246 | 6 |
+| smartadserver.com | 2737 | 2744 | 7 |
+| ogury.com | 864 | 872 | 8 |
+| pubmatic.com | 6551 | 6559 | 8 |
+| richaudience.com | 1425 | 1434 | 9 |
+| inmobi.com | 3252 | 3262 | 10 |
+| rubiconproject.com | 3348 | 3362 | 14 |
+| openx.com | 8188 | 8240 | 52 |
+| loopme.com | 8719 | 8836 | 117 |
 
 
 ## Ad-tech companies that gained publishers
 
 | ad system | publishers before | after | gained |
 |---|---|---|---|
-| wunderkind.co | 17 | 18 | independent.co.uk |
+| adform.com | 40 | 41 | weather.com |
+| axonix.com | 18 | 19 | rollingstone.com |
+| kntxy.com | 3 | 4 | rollingstone.com |
+| krushmedia.com | 21 | 22 | rollingstone.com |
+| motorik.io | 10 | 11 | rollingstone.com |
+| nativo.com | 41 | 42 | theguardian.com |
+| opera.com | 12 | 13 | rollingstone.com |
+| programmaticx.ai | 7 | 8 | rollingstone.com |
+| richaudience.com | 33 | 34 | weather.com |
+| shemedia.com | 0 | 1 | rollingstone.com |
+| ssp.cadent.com | 21 | 22 | bleacherreport.com |
+| yahoo.com | 57 | 58 | weather.com |

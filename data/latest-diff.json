@@ -1,84 +1,164 @@
 {
- "date": "2026-11-30",
- "previous": "2026-11-23",
- "compared_publishers": 61,
- "compared_exchanges": 40,
+ "date": "2026-12-07",
+ "previous": "2026-11-30",
+ "compared_publishers": 62,
+ "compared_exchanges": 38,
  "adsys": [
   {
-   "adsys": "wunderkind.co",
-   "before": 17,
-   "after": 18,
+   "adsys": "adform.com",
+   "before": 40,
+   "after": 41,
    "lost": [],
    "gained": [
-    "independent.co.uk"
+    "weather.com"
+   ]
+  },
+  {
+   "adsys": "axonix.com",
+   "before": 18,
+   "after": 19,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "kntxy.com",
+   "before": 3,
+   "after": 4,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "krushmedia.com",
+   "before": 21,
+   "after": 22,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "mediafuse.com",
+   "before": 7,
+   "after": 6,
+   "lost": [
+    "reuters.com"
+   ],
+   "gained": []
+  },
+  {
+   "adsys": "motorik.io",
+   "before": 10,
+   "after": 11,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "nativo.com",
+   "before": 41,
+   "after": 42,
+   "lost": [],
+   "gained": [
+    "theguardian.com"
+   ]
+  },
+  {
+   "adsys": "opera.com",
+   "before": 12,
+   "after": 13,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "programmaticx.ai",
+   "before": 7,
+   "after": 8,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "richaudience.com",
+   "before": 33,
+   "after": 34,
+   "lost": [],
+   "gained": [
+    "weather.com"
+   ]
+  },
+  {
+   "adsys": "shemedia.com",
+   "before": 0,
+   "after": 1,
+   "lost": [],
+   "gained": [
+    "rollingstone.com"
+   ]
+  },
+  {
+   "adsys": "ssp.cadent.com",
+   "before": 21,
+   "after": 22,
+   "lost": [],
+   "gained": [
+    "bleacherreport.com"
+   ]
+  },
+  {
+   "adsys": "yahoo.com",
+   "before": 57,
+   "after": 58,
+   "lost": [],
+   "gained": [
+    "weather.com"
    ]
   }
  ],
  "companies": [
   {
-   "key": "365fitnesshub.tv",
-   "name": "365 Fitness Hub",
-   "domain": "365fitnesshub.tv",
-   "exchanges_before": 6,
+   "key": "360playvid.com",
+   "name": "360playvid",
+   "domain": "360playvid.com",
+   "exchanges_before": 5,
    "exchanges_after": 4,
    "listings_before": 6,
    "listings_after": 4,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "5giphpocuu-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "5giphpocuu-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "a5xqavydbq-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "a5xqavydbq-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "aceex.io",
-   "name": "Aceex [HB]",
-   "domain": "aceex.io",
-   "exchanges_before": 12,
-   "exchanges_after": 13,
-   "listings_before": 12,
-   "listings_after": 13,
-   "dropped_from": [],
-   "added_to": [
-    "seedtag.com"
-   ]
-  },
-  {
-   "key": "ad360.live",
-   "name": "Digital Solution International Company Limited",
-   "domain": "ad360.live",
-   "exchanges_before": 4,
-   "exchanges_after": 2,
-   "listings_before": 4,
-   "listings_after": 2,
+   "key": "39mag.thankyu.co.jp",
+   "name": "ARIGATO Corporation",
+   "domain": "39mag.thankyu.co.jp",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "9dotsmedia.com",
+   "name": "9dotsmedia",
+   "domain": "9dotsmedia.com",
+   "exchanges_before": 18,
+   "exchanges_after": 17,
+   "listings_before": 21,
+   "listings_after": 20,
+   "dropped_from": [
+    "media.net"
    ],
    "added_to": []
   },
@@ -88,46 +168,45 @@
    "domain": "adapex.io",
    "exchanges_before": 22,
    "exchanges_after": 22,
-   "listings_before": 47,
-   "listings_after": 48,
+   "listings_before": 48,
+   "listings_after": 47,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "adgage.es",
-   "name": "AdGage",
-   "domain": "adgage.es",
+   "key": "adelement.com",
+   "name": "AdElement Vast Inc",
+   "domain": "adelement.com",
+   "exchanges_before": 10,
+   "exchanges_after": 9,
+   "listings_before": 15,
+   "listings_after": 14,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "adforus.co.kr",
+   "name": "Adforus Co.,Ltd",
+   "domain": "adforus.co.kr",
    "exchanges_before": 2,
-   "exchanges_after": 4,
-   "listings_before": 4,
-   "listings_after": 4,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
   },
   {
-   "key": "adgood.org",
-   "name": "AdGood Foundation",
-   "domain": "adgood.org",
-   "exchanges_before": 1,
+   "key": "adgage.es",
+   "name": "adgagedemo",
+   "domain": "adgage.es",
+   "exchanges_before": 4,
    "exchanges_after": 2,
-   "listings_before": 1,
+   "listings_before": 4,
    "listings_after": 2,
-   "dropped_from": [],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "adop.cc",
-   "name": "ADOP INDONESIA - KR",
-   "domain": "adop.cc",
-   "exchanges_before": 6,
-   "exchanges_after": 4,
-   "listings_before": 14,
-   "listings_after": 12,
    "dropped_from": [
     "appnexus.com",
     "xandr.com"
@@ -135,43 +214,130 @@
    "added_to": []
   },
   {
-   "key": "adplay.it",
-   "name": "Azerion Technology B.V. - Adplay S.R.L.",
-   "domain": "adplay.it",
-   "exchanges_before": 13,
-   "exchanges_after": 15,
-   "listings_before": 23,
-   "listings_after": 25,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "adrmediacompany.com.br",
-   "name": "AD+R",
-   "domain": "adrmediacompany.com.br",
+   "key": "aditude-direct.com",
+   "name": "Aditude Direct",
+   "domain": "aditude-direct.com",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
    "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com"
+    "amxrtb.com"
    ]
   },
   {
-   "key": "advfn.com",
-   "name": "ADVFN PLC",
-   "domain": "advfn.com",
-   "exchanges_before": 2,
+   "key": "aditude.com",
+   "name": "Aditude [HB]",
+   "domain": "aditude.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "aditude.io",
+   "name": "Aditude",
+   "domain": "aditude.io",
+   "exchanges_before": 24,
+   "exchanges_after": 25,
+   "listings_before": 38,
+   "listings_after": 39,
+   "dropped_from": [],
+   "added_to": [
+    "seedtag.com"
+   ]
+  },
+  {
+   "key": "admixplay.com",
+   "name": "WAM Group LTD",
+   "domain": "admixplay.com",
+   "exchanges_before": 3,
+   "exchanges_after": 2,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "adnimation.com",
+   "name": "ADNIMATION LTD",
+   "domain": "adnimation.com",
+   "exchanges_before": 22,
+   "exchanges_after": 22,
+   "listings_before": 36,
+   "listings_after": 35,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "adrmediacompany.com.br",
+   "name": "AD+R",
+   "domain": "adrmediacompany.com.br",
+   "exchanges_before": 1,
    "exchanges_after": 0,
-   "listings_before": 2,
+   "listings_before": 1,
    "listings_after": 0,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "improvedigital.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "adroot.io",
+   "name": "AdRoot Technologies LLC",
+   "domain": "adroot.io",
+   "exchanges_before": 3,
+   "exchanges_after": 2,
+   "listings_before": 3,
+   "listings_after": 2,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "adsinflow.com",
+   "name": "Trempads LLC",
+   "domain": "adsinflow.com",
+   "exchanges_before": 1,
+   "exchanges_after": 2,
+   "listings_before": 4,
+   "listings_after": 5,
+   "dropped_from": [],
+   "added_to": [
+    "seedtag.com"
+   ]
+  },
+  {
+   "key": "adstacking.mp1.com",
+   "name": "Adstacking MP",
+   "domain": "adstacking.mp1.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "advista.no",
+   "name": "Advista AS",
+   "domain": "advista.no",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "improvedigital.com"
    ],
    "added_to": []
   },
@@ -179,316 +345,443 @@
    "key": "adwmg.com",
    "name": "WMG [HB]",
    "domain": "adwmg.com",
-   "exchanges_before": 18,
-   "exchanges_after": 19,
-   "listings_before": 23,
-   "listings_after": 24,
-   "dropped_from": [],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "alayans-media.com",
-   "name": "Alayans",
-   "domain": "alayans-media.com",
-   "exchanges_before": 6,
-   "exchanges_after": 6,
-   "listings_before": 12,
-   "listings_after": 13,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "algomedia.tech",
-   "name": "Algo Media Ltd",
-   "domain": "algomedia.tech",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
+   "exchanges_before": 19,
+   "exchanges_after": 18,
+   "listings_before": 24,
+   "listings_after": 22,
    "dropped_from": [
-    "ogury.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "anzu.io",
-   "name": "Anzu Virtual Reality LTD",
-   "domain": "anzu.io",
-   "exchanges_before": 23,
-   "exchanges_after": 24,
-   "listings_before": 37,
-   "listings_after": 38,
-   "dropped_from": [],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "app-stock.com",
-   "name": "App-stock",
-   "domain": "app-stock.com",
-   "exchanges_before": 11,
-   "exchanges_after": 12,
-   "listings_before": 13,
-   "listings_after": 14,
-   "dropped_from": [],
-   "added_to": [
-    "seedtag.com"
-   ]
-  },
-  {
-   "key": "arbigo.com",
-   "name": "Arbigo",
-   "domain": "arbigo.com",
+   "key": "agilecontent.com",
+   "name": "Agile Content S.A.",
+   "domain": "agilecontent.com",
    "exchanges_before": 3,
-   "exchanges_after": 1,
+   "exchanges_after": 4,
    "listings_before": 3,
-   "listings_after": 1,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "arcaneflow.com",
-   "name": "Arcaneflow LTD",
-   "domain": "arcaneflow.com",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "onetag.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "arkana.co.jp",
-   "name": "Arkana K.K.",
-   "domain": "arkana.co.jp",
-   "exchanges_before": 4,
-   "exchanges_after": 2,
-   "listings_before": 4,
-   "listings_after": 2,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "auramedia.ad",
-   "name": "Auramedia",
-   "domain": "auramedia.ad",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "video.unrulymedia.com"
-   ]
-  },
-  {
-   "key": "automatad.com",
-   "name": "Automatad Inc.",
-   "domain": "automatad.com",
-   "exchanges_before": 18,
-   "exchanges_after": 19,
-   "listings_before": 33,
-   "listings_after": 34,
-   "dropped_from": [
-    "inmobi.com"
-   ],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "axis-marketplace.com",
-   "name": "Axis Marketplace",
-   "domain": "axis-marketplace.com",
-   "exchanges_before": 12,
-   "exchanges_after": 11,
-   "listings_before": 15,
-   "listings_after": 14,
-   "dropped_from": [
-    "onetag.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "bandsintown.com",
-   "name": "ToneFuse, LLC",
-   "domain": "bandsintown.com",
-   "exchanges_before": 4,
-   "exchanges_after": 2,
-   "listings_before": 9,
-   "listings_after": 7,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "batanga.com",
-   "name": "Vix (vix.com) / Batanga Media Exchange",
-   "domain": "batanga.com",
-   "exchanges_before": 0,
-   "exchanges_after": 2,
-   "listings_before": 0,
-   "listings_after": 2,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "bematterfull.com",
-   "name": "BeMatterfull",
-   "domain": "bematterfull.com",
-   "exchanges_before": 6,
-   "exchanges_after": 7,
-   "listings_before": 6,
-   "listings_after": 7,
-   "dropped_from": [],
-   "added_to": [
-    "loopme.com"
-   ]
-  },
-  {
-   "key": "bidmachine.io",
-   "name": "Bid Machine",
-   "domain": "bidmachine.io",
-   "exchanges_before": 21,
-   "exchanges_after": 22,
-   "listings_before": 30,
-   "listings_after": 31,
-   "dropped_from": [],
-   "added_to": [
-    "undertone.com"
-   ]
-  },
-  {
-   "key": "bluexad.ai",
-   "name": "BlueX",
-   "domain": "bluexad.ai",
-   "exchanges_before": 8,
-   "exchanges_after": 8,
-   "listings_before": 8,
-   "listings_after": 9,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "bluexads.ai",
-   "name": "BlueX Video (oRTB)",
-   "domain": "bluexads.ai",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "pubmatic.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "blutonic.com",
-   "name": "bluTonic, Inc.",
-   "domain": "blutonic.com",
-   "exchanges_before": 9,
-   "exchanges_after": 7,
-   "listings_before": 9,
-   "listings_after": 7,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "boutiqueaudience.com",
-   "name": "Boutique Audience Network LLC",
-   "domain": "boutiqueaudience.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
+   "listings_after": 4,
    "dropped_from": [],
    "added_to": [
     "rubiconproject.com"
    ]
   },
   {
-   "key": "brave.io",
-   "name": "Brave",
-   "domain": "brave.io",
-   "exchanges_before": 1,
-   "exchanges_after": 1,
-   "listings_before": 3,
-   "listings_after": 2,
-   "dropped_from": [],
+   "key": "aleadinfo.com",
+   "name": "Adrenalead",
+   "domain": "aleadinfo.com",
+   "exchanges_before": 7,
+   "exchanges_after": 5,
+   "listings_before": 7,
+   "listings_after": 5,
+   "dropped_from": [
+    "appnexus.com",
+    "xandr.com"
+   ],
    "added_to": []
   },
   {
-   "key": "brealtime.com",
-   "name": "EMX Digital, LLC",
-   "domain": "brealtime.com",
-   "exchanges_before": 3,
+   "key": "algogear.com",
+   "name": "algogear",
+   "domain": "algogear.com",
+   "exchanges_before": 0,
    "exchanges_after": 1,
-   "listings_before": 3,
+   "listings_before": 0,
    "listings_after": 1,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "bridgeupp.com",
-   "name": "BridgeUpp- ORTB",
-   "domain": "bridgeupp.com",
-   "exchanges_before": 6,
-   "exchanges_after": 4,
-   "listings_before": 8,
-   "listings_after": 6,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "camino-labs.com",
-   "name": "Camino-Labs",
-   "domain": "camino-labs.com",
-   "exchanges_before": 2,
-   "exchanges_after": 4,
-   "listings_before": 2,
-   "listings_after": 4,
    "dropped_from": [],
    "added_to": [
-    "rubiconproject.com",
+    "smaato.com"
+   ]
+  },
+  {
+   "key": "aljazeera.com",
+   "name": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "alright.com.br",
+   "name": "Alright Comunicacao e Midia Ltda",
+   "domain": "alright.com.br",
+   "exchanges_before": 11,
+   "exchanges_after": 11,
+   "listings_before": 11,
+   "listings_after": 12,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "americanhometownmedia.com",
+   "name": "American Hometown Media, Inc.",
+   "domain": "americanhometownmedia.com",
+   "exchanges_before": 9,
+   "exchanges_after": 8,
+   "listings_before": 12,
+   "listings_after": 11,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "aniview.com",
+   "name": "Aniview",
+   "domain": "aniview.com",
+   "exchanges_before": 16,
+   "exchanges_after": 16,
+   "listings_before": 123,
+   "listings_after": 121,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "anyclip.com",
+   "name": "Anyclip",
+   "domain": "anyclip.com",
+   "exchanges_before": 17,
+   "exchanges_after": 16,
+   "listings_before": 34,
+   "listings_after": 33,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "anymindgroup.com",
+   "name": "AnyMind Group Pte., Ltd.",
+   "domain": "anymindgroup.com",
+   "exchanges_before": 5,
+   "exchanges_after": 5,
+   "listings_before": 10,
+   "listings_after": 7,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "applinear.com",
+   "name": "Applinear",
+   "domain": "applinear.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "apricotads.io",
+   "name": "Apricot Programmatic Solutions",
+   "domain": "apricotads.io",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
     "triplelift.com"
    ]
   },
   {
-   "key": "carambo.la",
-   "name": "FireArc Technologies Ltd",
-   "domain": "carambo.la",
-   "exchanges_before": 9,
-   "exchanges_after": 8,
-   "listings_before": 20,
-   "listings_after": 8,
+   "key": "ascendxnow.com",
+   "name": "AscendX Media Technologies Pte. Ltd.",
+   "domain": "ascendxnow.com",
+   "exchanges_before": 2,
+   "exchanges_after": 3,
+   "listings_before": 2,
+   "listings_after": 3,
+   "dropped_from": [],
+   "added_to": [
+    "rubiconproject.com"
+   ]
+  },
+  {
+   "key": "atunwadigital.com",
+   "name": "Atunwa Digital LLC",
+   "domain": "atunwadigital.com",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 11,
+   "listings_after": 9,
    "dropped_from": [
-    "openx.com"
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "audire.fm",
+   "name": "Audire Media",
+   "domain": "audire.fm",
+   "exchanges_before": 1,
+   "exchanges_after": 2,
+   "listings_before": 1,
+   "listings_after": 2,
+   "dropped_from": [],
+   "added_to": [
+    "video.unrulymedia.com"
+   ]
+  },
+  {
+   "key": "auramedia.ad",
+   "name": "Auramedia",
+   "domain": "auramedia.ad",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "video.unrulymedia.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "automatad.com",
+   "name": "Automatad Inc.",
+   "domain": "automatad.com",
+   "exchanges_before": 19,
+   "exchanges_after": 19,
+   "listings_before": 34,
+   "listings_after": 33,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "axis-marketplace.com",
+   "name": "Axis Marketplace",
+   "domain": "axis-marketplace.com",
+   "exchanges_before": 10,
+   "exchanges_after": 11,
+   "listings_before": 13,
+   "listings_after": 14,
+   "dropped_from": [],
+   "added_to": [
+    "onetag.com"
+   ]
+  },
+  {
+   "key": "begenuin.com",
+   "name": "Genuin inc",
+   "domain": "begenuin.com",
+   "exchanges_before": 5,
+   "exchanges_after": 4,
+   "listings_before": 5,
+   "listings_after": 4,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "benesse.ne.jp",
+   "name": "Benesse Corporation",
+   "domain": "benesse.ne.jp",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "betweenx.com",
+   "name": "BetweenX",
+   "domain": "betweenx.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "bigo.sg",
+   "name": "Bigo",
+   "domain": "bigo.sg",
+   "exchanges_before": 17,
+   "exchanges_after": 17,
+   "listings_before": 26,
+   "listings_after": 25,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "blitz.gg",
+   "name": "Solomid Corporation",
+   "domain": "blitz.gg",
+   "exchanges_before": 6,
+   "exchanges_after": 5,
+   "listings_before": 7,
+   "listings_after": 6,
+   "dropped_from": [
+    "rubiconproject.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "bloxdigital.com",
+   "name": "INN Partners L.C dba Blox Digital",
+   "domain": "bloxdigital.com",
+   "exchanges_before": 8,
+   "exchanges_after": 7,
+   "listings_before": 10,
+   "listings_after": 9,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "bluefocus.com",
+   "name": "BluefocusRTBD",
+   "domain": "bluefocus.com",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [
+    "triplelift.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "bluexad.ai",
+   "name": "BlueX",
+   "domain": "bluexad.ai",
+   "exchanges_before": 8,
+   "exchanges_after": 9,
+   "listings_before": 9,
+   "listings_after": 10,
+   "dropped_from": [],
+   "added_to": [
+    "triplelift.com"
+   ]
+  },
+  {
+   "key": "boldcollective.co",
+   "name": "Bold Screen Media LLC",
+   "domain": "boldcollective.co",
+   "exchanges_before": 7,
+   "exchanges_after": 7,
+   "listings_before": 13,
+   "listings_after": 12,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "brand-community-network.de",
+   "name": "BCN Brand Community Network GmbH",
+   "domain": "brand-community-network.de",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
+    "triplelift.com"
+   ]
+  },
+  {
+   "key": "browsi.com",
+   "name": "Brow.si Mobile, ltd.",
+   "domain": "browsi.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "buysellads.com",
+   "name": "Buysellads",
+   "domain": "buysellads.com",
+   "exchanges_before": 16,
+   "exchanges_after": 16,
+   "listings_before": 39,
+   "listings_after": 38,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "camico.io",
+   "name": "Camico LLC",
+   "domain": "camico.io",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "carbonatix.com",
+   "name": "Carbonatix LTD",
+   "domain": "carbonatix.com",
+   "exchanges_before": 9,
+   "exchanges_after": 10,
+   "listings_before": 13,
+   "listings_after": 14,
+   "dropped_from": [],
+   "added_to": [
+    "triplelift.com"
+   ]
+  },
+  {
+   "key": "carbonbatix.com",
+   "name": "Carbonatix",
+   "domain": "carbonbatix.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "triplelift.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "carpentermediagroup.com",
+   "name": "CarpenterMedia",
+   "domain": "carpentermediagroup.com",
+   "exchanges_before": 0,
+   "exchanges_after": 2,
+   "listings_before": 0,
+   "listings_after": 2,
+   "dropped_from": [],
+   "added_to": [
+    "sharethrough.com",
+    "smartadserver.com"
+   ]
+  },
+  {
+   "key": "castify.ai",
+   "name": "CastifyLtd",
+   "domain": "castify.ai",
+   "exchanges_before": 14,
+   "exchanges_after": 12,
+   "listings_before": 31,
+   "listings_after": 29,
+   "dropped_from": [
+    "media.net",
+    "rubiconproject.com"
    ],
    "added_to": []
   },
@@ -497,310 +790,389 @@
    "name": "CereOneMediapteltd",
    "domain": "cereone.com",
    "exchanges_before": 4,
-   "exchanges_after": 4,
-   "listings_before": 11,
-   "listings_after": 13,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "cleanmedia.net",
-   "name": "Clean Media",
-   "domain": "cleanmedia.net",
-   "exchanges_before": 15,
-   "exchanges_after": 17,
-   "listings_before": 27,
-   "listings_after": 29,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "communityhired.com",
-   "name": "Fandoom LLC DBA Community Hired",
-   "domain": "communityhired.com",
-   "exchanges_before": 7,
-   "exchanges_after": 5,
-   "listings_before": 7,
-   "listings_after": 5,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "cosmo.co",
-   "name": "Cosmose",
-   "domain": "cosmo.co",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "ogury.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "deliverymedia.es",
-   "name": "Delivery Media S.L",
-   "domain": "deliverymedia.es",
-   "exchanges_before": 8,
-   "exchanges_after": 6,
-   "listings_before": 8,
-   "listings_after": 6,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "discovered.tv",
-   "name": "Discovered USA Inc",
-   "domain": "discovered.tv",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "inmobi.com"
-   ]
-  },
-  {
-   "key": "distroscale.com",
-   "name": "DistroScale, Inc.",
-   "domain": "distroscale.com",
-   "exchanges_before": 8,
-   "exchanges_after": 7,
-   "listings_before": 18,
-   "listings_after": 17,
+   "exchanges_after": 3,
+   "listings_before": 13,
+   "listings_after": 12,
    "dropped_from": [
     "rubiconproject.com"
    ],
    "added_to": []
   },
   {
-   "key": "edgemediapartners.com",
-   "name": "Edge Technology Services, Inc",
-   "domain": "edgemediapartners.com",
+   "key": "clearbidtechnologies.com",
+   "name": "ClearBid Technologies LLC",
+   "domain": "clearbidtechnologies.com",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
    "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "media.net"
+    "improvedigital.com"
    ]
   },
   {
-   "key": "emxdigital.com",
-   "name": "EMX",
-   "domain": "emxdigital.com",
+   "key": "coloip.com",
+   "name": "Colo IP Networks, LLC",
+   "domain": "coloip.com",
    "exchanges_before": 2,
    "exchanges_after": 0,
-   "listings_before": 4,
+   "listings_before": 2,
    "listings_after": 0,
    "dropped_from": [
     "appnexus.com",
     "xandr.com"
    ],
    "added_to": []
+  },
+  {
+   "key": "concursosnobrasil.com",
+   "name": "Sistema Roriz de Comunicacao LTDA",
+   "domain": "concursosnobrasil.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "consumable.com",
+   "name": "Consumable",
+   "domain": "consumable.com",
+   "exchanges_before": 15,
+   "exchanges_after": 14,
+   "listings_before": 27,
+   "listings_after": 25,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "copper6.com",
+   "name": "Copper6 app",
+   "domain": "copper6.com",
+   "exchanges_before": 22,
+   "exchanges_after": 23,
+   "listings_before": 27,
+   "listings_after": 28,
+   "dropped_from": [],
+   "added_to": [
+    "media.net"
+   ]
+  },
+  {
+   "key": "cordlessmedia.com",
+   "name": "Cordless Media, LLC",
+   "domain": "cordlessmedia.com",
+   "exchanges_before": 7,
+   "exchanges_after": 8,
+   "listings_before": 8,
+   "listings_after": 10,
+   "dropped_from": [],
+   "added_to": [
+    "smartadserver.com"
+   ]
+  },
+  {
+   "key": "corporate.quick.co.jp",
+   "name": "Quick, Inc.",
+   "domain": "corporate.quick.co.jp",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "cosmosmagazine.com",
+   "name": "Gday Advertising",
+   "domain": "cosmosmagazine.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "cuedart.com",
+   "name": "Cuedart Limited",
+   "domain": "cuedart.com",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 4,
+   "listings_after": 2,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "datacygnal.io",
+   "name": "BCM International LLC",
+   "domain": "datacygnal.io",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 19,
+   "listings_after": 17,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "didna.io",
+   "name": "DiDNA",
+   "domain": "didna.io",
+   "exchanges_before": 15,
+   "exchanges_after": 14,
+   "listings_before": 24,
+   "listings_after": 23,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "digitalturbine.com",
+   "name": "Digital Turbine",
+   "domain": "digitalturbine.com",
+   "exchanges_before": 9,
+   "exchanges_after": 8,
+   "listings_before": 15,
+   "listings_after": 14,
+   "dropped_from": [
+    "onetag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "driftpixel.ai",
+   "name": "Drift Pixel",
+   "domain": "driftpixel.ai",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 7,
+   "listings_after": 6,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "duplex.com",
+   "name": "Duplex Technologies Inc.",
+   "domain": "duplex.com",
+   "exchanges_before": 2,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "appnexus.com",
+    "xandr.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "econostrum.info",
+   "name": "SST Groupe Media",
+   "domain": "econostrum.info",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "elespanol.com",
+   "name": "HATHOR DIGITAL S.L.",
+   "domain": "elespanol.com",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
+    "seedtag.com"
+   ]
   },
   {
    "key": "engagemedia.tv",
    "name": "Engage Media TV LTD",
    "domain": "engagemedia.tv",
    "exchanges_before": 4,
-   "exchanges_after": 5,
+   "exchanges_after": 3,
    "listings_before": 4,
-   "listings_after": 5,
+   "listings_after": 3,
+   "dropped_from": [
+    "loopme.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "enhance.co.jp",
+   "name": "Enhance Inc",
+   "domain": "enhance.co.jp",
+   "exchanges_before": 9,
+   "exchanges_after": 9,
+   "listings_before": 16,
+   "listings_after": 14,
    "dropped_from": [],
-   "added_to": [
-    "onetag.com"
-   ]
+   "added_to": []
   },
   {
    "key": "enthusiastgaming.com",
    "name": "Enthusiast Gaming",
    "domain": "enthusiastgaming.com",
-   "exchanges_before": 12,
-   "exchanges_after": 10,
-   "listings_before": 15,
-   "listings_after": 13,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "eskimi.com",
-   "name": "Eskimi UAB",
-   "domain": "eskimi.com",
-   "exchanges_before": 18,
-   "exchanges_after": 18,
-   "listings_before": 23,
-   "listings_after": 24,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "etus.com.br",
-   "name": "ETUS MEDIA DIGITAL LTDA",
-   "domain": "etus.com.br",
-   "exchanges_before": 2,
-   "exchanges_after": 0,
-   "listings_before": 2,
-   "listings_after": 0,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "evolution-adv.it",
-   "name": "Evolution ADV srl.",
-   "domain": "evolution-adv.it",
-   "exchanges_before": 1,
-   "exchanges_after": 3,
-   "listings_before": 3,
-   "listings_after": 5,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "f5ibdm34gq-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "f5ibdm34gq-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "flashb.id",
-   "name": "MEETSCALE",
-   "domain": "flashb.id",
-   "exchanges_before": 19,
-   "exchanges_after": 19,
-   "listings_before": 32,
-   "listings_after": 31,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "flightradar24.com",
-   "name": "Flightradar24 AB",
-   "domain": "flightradar24.com",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
+   "exchanges_before": 10,
+   "exchanges_after": 9,
+   "listings_before": 13,
+   "listings_after": 12,
    "dropped_from": [
     "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "fomo-tv.com",
-   "name": "Fomo TV",
-   "domain": "fomo-tv.com",
-   "exchanges_before": 3,
-   "exchanges_after": 4,
-   "listings_before": 8,
-   "listings_after": 9,
-   "dropped_from": [],
-   "added_to": [
-    "conversantmedia.com"
-   ]
-  },
-  {
-   "key": "futureplc.com",
-   "name": "FUTURE_PLC",
-   "domain": "futureplc.com",
-   "exchanges_before": 24,
-   "exchanges_after": 24,
-   "listings_before": 38,
-   "listings_after": 39,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "fwygfxq7q2-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "fwygfxq7q2-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "gayadnetwork.com",
-   "name": "Gay Ad Network",
-   "domain": "gayadnetwork.com",
-   "exchanges_before": 2,
+   "key": "escalax.io",
+   "name": "Escalax",
+   "domain": "escalax.io",
+   "exchanges_before": 4,
    "exchanges_after": 3,
-   "listings_before": 2,
-   "listings_after": 3,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
-  },
-  {
-   "key": "gda.com",
-   "name": "GDA Digital",
-   "domain": "gda.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
-  },
-  {
-   "key": "getmediamx.com",
-   "name": "Get Media MX",
-   "domain": "getmediamx.com",
-   "exchanges_before": 6,
-   "exchanges_after": 5,
    "listings_before": 6,
-   "listings_after": 5,
+   "listings_after": 4,
    "dropped_from": [
-    "rubiconproject.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "girlgames.com",
-   "name": "Cool Games Publishing B.V.",
-   "domain": "girlgames.com",
+   "key": "estrellamedia.com",
+   "name": "Estrella Media",
+   "domain": "estrellamedia.com",
+   "exchanges_before": 1,
+   "exchanges_after": 2,
+   "listings_before": 1,
+   "listings_after": 2,
+   "dropped_from": [],
+   "added_to": [
+    "nativo.com"
+   ]
+  },
+  {
+   "key": "eyepopperdigital.com",
+   "name": "Eye Popper Digital",
+   "domain": "eyepopperdigital.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "ezoic.ai",
+   "name": "Ezoic",
+   "domain": "ezoic.ai",
+   "exchanges_before": 27,
+   "exchanges_after": 26,
+   "listings_before": 47,
+   "listings_after": 46,
+   "dropped_from": [
+    "emxdgt.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "fabrik.com",
+   "name": "Distractify",
+   "domain": "fabrik.com",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 24,
+   "listings_after": 23,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "fandom.com",
+   "name": "Fandom [OW]",
+   "domain": "fandom.com",
    "exchanges_before": 2,
-   "exchanges_after": 0,
+   "exchanges_after": 1,
    "listings_before": 2,
-   "listings_after": 0,
+   "listings_after": 1,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "fanserv.com",
+   "name": "B3 Connect LLC., DBA Fanserv",
+   "domain": "fanserv.com",
+   "exchanges_before": 12,
+   "exchanges_after": 10,
+   "listings_before": 18,
+   "listings_after": 16,
    "dropped_from": [
     "appnexus.com",
     "xandr.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "forebase.com",
+   "name": "Zillian SA",
+   "domain": "forebase.com",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 9,
+   "listings_after": 8,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "franklymedia.com",
+   "name": "Frankly Media",
+   "domain": "franklymedia.com",
+   "exchanges_before": 9,
+   "exchanges_after": 8,
+   "listings_before": 12,
+   "listings_after": 11,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "getreceptiv.com",
+   "name": "Contxtful",
+   "domain": "getreceptiv.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "seedtag.com"
    ],
    "added_to": []
   },
@@ -808,11 +1180,24 @@
    "key": "google.com",
    "name": "Google AdExchange",
    "domain": "google.com",
-   "exchanges_before": 26,
-   "exchanges_after": 26,
-   "listings_before": 20052,
-   "listings_after": 19876,
+   "exchanges_before": 24,
+   "exchanges_after": 24,
+   "listings_before": 19741,
+   "listings_after": 18973,
    "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "gravite.net",
+   "name": "AddApptr GmbH",
+   "domain": "gravite.net",
+   "exchanges_before": 11,
+   "exchanges_after": 10,
+   "listings_before": 15,
+   "listings_after": 14,
+   "dropped_from": [
+    "smaato.com"
+   ],
    "added_to": []
   },
   {
@@ -821,169 +1206,111 @@
    "domain": "groupm.com",
    "exchanges_before": 4,
    "exchanges_after": 4,
-   "listings_before": 37,
-   "listings_after": 19,
+   "listings_before": 19,
+   "listings_after": 17,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "grupazpr.pl",
-   "name": "Grupa ZPR",
-   "domain": "grupazpr.pl",
+   "key": "grupogodo.com",
+   "name": "Godo Strategies S.L.U.",
+   "domain": "grupogodo.com",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
    "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "triplelift.com"
+    "seedtag.com"
    ]
   },
   {
-   "key": "heymatic.com",
-   "name": "HEYMATIC S.R.L.",
-   "domain": "heymatic.com",
-   "exchanges_before": 11,
-   "exchanges_after": 11,
-   "listings_before": 12,
-   "listings_after": 11,
+   "key": "hoppex.hu",
+   "name": "HOPPex",
+   "domain": "hoppex.hu",
+   "exchanges_before": 7,
+   "exchanges_after": 7,
+   "listings_before": 27,
+   "listings_after": 28,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "hispanicexchange.com",
-   "name": "Hispanic Exchange",
-   "domain": "hispanicexchange.com",
-   "exchanges_before": 6,
-   "exchanges_after": 4,
-   "listings_before": 6,
-   "listings_after": 4,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "hyzq7wj5x2-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "hyzq7wj5x2-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "iconosquare.com",
-   "name": "OXOM",
-   "domain": "iconosquare.com",
+   "key": "hyprmx.com",
+   "name": "Jun Group",
+   "domain": "hyprmx.com",
    "exchanges_before": 1,
    "exchanges_after": 0,
    "listings_before": 1,
    "listings_after": 0,
    "dropped_from": [
-    "rubiconproject.com"
+    "media.net"
    ],
    "added_to": []
-  },
-  {
-   "key": "idmgroup.com",
-   "name": "IDM - INGENIERIE DIFFUSION MULTIMEDIA",
-   "domain": "idmgroup.com",
-   "exchanges_before": 16,
-   "exchanges_after": 17,
-   "listings_before": 24,
-   "listings_after": 25,
-   "dropped_from": [],
-   "added_to": [
-    "video.unrulymedia.com"
-   ]
   },
   {
    "key": "ignitemediatech.com",
    "name": "IGNITE MEDIA TECH INC",
    "domain": "ignitemediatech.com",
    "exchanges_before": 15,
-   "exchanges_after": 15,
-   "listings_before": 16,
-   "listings_after": 17,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "impresa.pt",
-   "name": "Impresa Publishing SA",
-   "domain": "impresa.pt",
-   "exchanges_before": 2,
-   "exchanges_after": 0,
-   "listings_before": 2,
-   "listings_after": 0,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "incrementx.com",
-   "name": "IncrementX",
-   "domain": "incrementx.com",
-   "exchanges_before": 4,
-   "exchanges_after": 3,
-   "listings_before": 6,
-   "listings_after": 5,
-   "dropped_from": [
-    "onetag.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "inmobi.com",
-   "name": "Inmobi",
-   "domain": "inmobi.com",
-   "exchanges_before": 14,
-   "exchanges_after": 15,
-   "listings_before": 28,
-   "listings_after": 29,
-   "dropped_from": [],
-   "added_to": [
-    "undertone.com"
-   ]
-  },
-  {
-   "key": "insticator.com",
-   "name": "Insticator",
-   "domain": "insticator.com",
-   "exchanges_before": 19,
-   "exchanges_after": 20,
-   "listings_before": 28,
-   "listings_after": 29,
+   "exchanges_after": 16,
+   "listings_before": 17,
+   "listings_after": 19,
    "dropped_from": [],
    "added_to": [
     "triplelift.com"
    ]
   },
   {
-   "key": "kineton.it",
-   "name": "Kineton s.r.l",
-   "domain": "kineton.it",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
+   "key": "impremedia.com",
+   "name": "Impremedia Operating Company, LLC",
+   "domain": "impremedia.com",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
    "listings_before": 2,
-   "listings_after": 0,
+   "listings_after": 1,
    "dropped_from": [
-    "freewheel.tv"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "kodigital.io",
-   "name": "Knockout Digital LTD",
-   "domain": "kodigital.io",
+   "key": "indicue.com",
+   "name": "IndiCue Inc",
+   "domain": "indicue.com",
+   "exchanges_before": 11,
+   "exchanges_after": 11,
+   "listings_before": 13,
+   "listings_after": 12,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "investingchannel.com",
+   "name": "Investing Channel",
+   "domain": "investingchannel.com",
+   "exchanges_before": 12,
+   "exchanges_after": 12,
+   "listings_before": 20,
+   "listings_after": 21,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "iqdigital.de",
+   "name": "iq digital media marketing gmbh",
+   "domain": "iqdigital.de",
+   "exchanges_before": 11,
+   "exchanges_after": 11,
+   "listings_before": 25,
+   "listings_after": 24,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "jcprog.com",
+   "name": "JC Programmatic LTD",
+   "domain": "jcprog.com",
    "exchanges_before": 0,
    "exchanges_after": 2,
    "listings_before": 0,
@@ -995,43 +1322,81 @@
    ]
   },
   {
-   "key": "koymobi.com",
-   "name": "Hong Kong KoyMobi Technology Co., Limited",
-   "domain": "koymobi.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "connatix.com"
-   ]
-  },
-  {
-   "key": "latamdigital.com",
-   "name": "Primia Digital",
-   "domain": "latamdigital.com",
-   "exchanges_before": 2,
-   "exchanges_after": 0,
-   "listings_before": 2,
-   "listings_after": 0,
+   "key": "journeymv.com",
+   "name": "Journey",
+   "domain": "journeymv.com",
+   "exchanges_before": 20,
+   "exchanges_after": 19,
+   "listings_before": 25,
+   "listings_after": 24,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "improvedigital.com"
    ],
    "added_to": []
   },
   {
-   "key": "lgads.tv",
-   "name": "LG Ads",
-   "domain": "lgads.tv",
-   "exchanges_before": 18,
-   "exchanges_after": 19,
-   "listings_before": 27,
-   "listings_after": 28,
+   "key": "kakaku.com",
+   "name": "Enhance Inc.",
+   "domain": "kakaku.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "kleinanzeigen.de",
+   "name": "Kleinanzeigen",
+   "domain": "kleinanzeigen.de",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "kotsu-times.jp",
+   "name": "kotsu-times sha",
+   "domain": "kotsu-times.jp",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "launchpotato.com",
+   "name": "Launch Media Solutions, LLC",
+   "domain": "launchpotato.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "lemrock.com",
+   "name": "Lemrock",
+   "domain": "lemrock.com",
+   "exchanges_before": 2,
+   "exchanges_after": 3,
+   "listings_before": 2,
+   "listings_after": 3,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com"
+    "triplelift.com"
    ]
   },
   {
@@ -1040,68 +1405,29 @@
    "domain": "limpid.tv",
    "exchanges_before": 17,
    "exchanges_after": 17,
-   "listings_before": 29,
-   "listings_after": 31,
+   "listings_before": 31,
+   "listings_after": 29,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "locality.com",
-   "name": "Locality Streaming, LLC",
-   "domain": "locality.com",
-   "exchanges_before": 6,
-   "exchanges_after": 8,
-   "listings_before": 9,
-   "listings_after": 11,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "loladigitalmedia.com",
-   "name": "Lola Digital Media LLC",
-   "domain": "loladigitalmedia.com",
+   "key": "login.infojobs.com.br",
+   "name": "Infojobs BR",
+   "domain": "login.infojobs.com.br",
    "exchanges_before": 0,
-   "exchanges_after": 1,
+   "exchanges_after": 2,
    "listings_before": 0,
-   "listings_after": 1,
+   "listings_after": 2,
    "dropped_from": [],
    "added_to": [
-    "rubiconproject.com"
+    "sharethrough.com",
+    "smartadserver.com"
    ]
   },
   {
-   "key": "madstream.net",
-   "name": "MadStream Sp. z.o.o.",
-   "domain": "madstream.net",
-   "exchanges_before": 6,
-   "exchanges_after": 7,
-   "listings_before": 9,
-   "listings_after": 10,
-   "dropped_from": [],
-   "added_to": [
-    "loopme.com"
-   ]
-  },
-  {
-   "key": "magicbid.ai",
-   "name": "MagicBid Prebid",
-   "domain": "magicbid.ai",
-   "exchanges_before": 3,
-   "exchanges_after": 4,
-   "listings_before": 4,
-   "listings_after": 5,
-   "dropped_from": [],
-   "added_to": [
-    "video.unrulymedia.com"
-   ]
-  },
-  {
-   "key": "mediahuis.be",
-   "name": "Mediahuis",
-   "domain": "mediahuis.be",
+   "key": "lovetvchannels.com",
+   "name": "Love TV Channels SL",
+   "domain": "lovetvchannels.com",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
@@ -1112,76 +1438,239 @@
    ]
   },
   {
-   "key": "mediahuis.nl",
-   "name": "Mediahuis Nederland B.V.",
-   "domain": "mediahuis.nl",
-   "exchanges_before": 0,
-   "exchanges_after": 2,
-   "listings_before": 0,
-   "listings_after": 3,
+   "key": "loyal.app",
+   "name": "loyal.app",
+   "domain": "loyal.app",
+   "exchanges_before": 5,
+   "exchanges_after": 6,
+   "listings_before": 7,
+   "listings_after": 8,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com",
-    "teads.tv"
+    "seedtag.com"
    ]
   },
   {
-   "key": "membrana-media.com",
-   "name": "MEMBRANA EUROPE",
-   "domain": "membrana-media.com",
-   "exchanges_before": 11,
-   "exchanges_after": 13,
-   "listings_before": 13,
-   "listings_after": 15,
+   "key": "lunamedia.io",
+   "name": "Luna Media",
+   "domain": "lunamedia.io",
+   "exchanges_before": 15,
+   "exchanges_after": 14,
+   "listings_before": 24,
+   "listings_after": 22,
+   "dropped_from": [
+    "rubiconproject.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "madmass.it",
+   "name": "MadMass.it",
+   "domain": "madmass.it",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "appnexus.com",
-    "xandr.com"
+    "ogury.com"
    ]
+  },
+  {
+   "key": "mangox.io",
+   "name": "MangoX",
+   "domain": "mangox.io",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "marktubegroup.com",
+   "name": "Marktube Group",
+   "domain": "marktubegroup.com",
+   "exchanges_before": 3,
+   "exchanges_after": 2,
+   "listings_before": 3,
+   "listings_after": 2,
+   "dropped_from": [
+    "teads.tv"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "maticway.com",
+   "name": "Maticway Media PTE Ltd",
+   "domain": "maticway.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "mediafuse.com",
+   "name": "Mediafuse",
+   "domain": "mediafuse.com",
+   "exchanges_before": 20,
+   "exchanges_after": 20,
+   "listings_before": 36,
+   "listings_after": 35,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "mediahuis.be",
+   "name": "Mediahuis",
+   "domain": "mediahuis.be",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "mediahuis.nl",
+   "name": "Mediahuis Nederland B.V.",
+   "domain": "mediahuis.nl",
+   "exchanges_before": 2,
+   "exchanges_after": 3,
+   "listings_before": 3,
+   "listings_after": 4,
+   "dropped_from": [],
+   "added_to": [
+    "seedtag.com"
+   ]
+  },
+  {
+   "key": "mediaverse.ai",
+   "name": "Mediaverse.ai LTD",
+   "domain": "mediaverse.ai",
+   "exchanges_before": 13,
+   "exchanges_after": 12,
+   "listings_before": 16,
+   "listings_after": 15,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "mediavine.com",
+   "name": "Mediavine",
+   "domain": "mediavine.com",
+   "exchanges_before": 33,
+   "exchanges_after": 32,
+   "listings_before": 65,
+   "listings_after": 63,
+   "dropped_from": [
+    "improvedigital.com"
+   ],
+   "added_to": []
   },
   {
    "key": "metaxsoft.com",
    "name": "METAX SOFTWARE PTE. LTD.",
    "domain": "metaxsoft.com",
-   "exchanges_before": 10,
+   "exchanges_before": 9,
    "exchanges_after": 9,
-   "listings_before": 19,
-   "listings_after": 18,
+   "listings_before": 18,
+   "listings_after": 17,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "minute-ly.com",
+   "name": "Minute.ly",
+   "domain": "minute-ly.com",
+   "exchanges_before": 9,
+   "exchanges_after": 10,
+   "listings_before": 16,
+   "listings_after": 17,
+   "dropped_from": [],
+   "added_to": [
+    "inmobi.com"
+   ]
+  },
+  {
+   "key": "missionmedia.ai",
+   "name": "Mission Media",
+   "domain": "missionmedia.ai",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 5,
+   "listings_after": 3,
    "dropped_from": [
-    "loopme.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "mmpww.com",
-   "name": "MENA MARKET PLACE DMCC",
-   "domain": "mmpww.com",
-   "exchanges_before": 2,
-   "exchanges_after": 3,
-   "listings_before": 2,
-   "listings_after": 3,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
+   "key": "mlion.io",
+   "name": "MLion Ads Ltd",
+   "domain": "mlion.io",
+   "exchanges_before": 5,
+   "exchanges_after": 4,
+   "listings_before": 5,
+   "listings_after": 4,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
   },
   {
    "key": "mngmnt.de",
    "name": "DA Media Management",
    "domain": "mngmnt.de",
-   "exchanges_before": 2,
-   "exchanges_after": 3,
-   "listings_before": 2,
-   "listings_after": 3,
+   "exchanges_before": 3,
+   "exchanges_after": 4,
+   "listings_before": 3,
+   "listings_after": 4,
    "dropped_from": [],
    "added_to": [
-    "onetag.com"
+    "ogury.com"
    ]
   },
   {
-   "key": "mobitech.io",
-   "name": "Pro MobiTech Technologies LTD",
-   "domain": "mobitech.io",
+   "key": "mobupps.com",
+   "name": "Mobupps international Ltd",
+   "domain": "mobupps.com",
+   "exchanges_before": 7,
+   "exchanges_after": 8,
+   "listings_before": 8,
+   "listings_after": 9,
+   "dropped_from": [],
+   "added_to": [
+    "triplelift.com"
+   ]
+  },
+  {
+   "key": "motorik.io",
+   "name": "Motorik",
+   "domain": "motorik.io",
+   "exchanges_before": 6,
+   "exchanges_after": 5,
+   "listings_before": 12,
+   "listings_after": 11,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "mpwdigital.com",
+   "name": "MPW Enterprises LLC",
+   "domain": "mpwdigital.com",
    "exchanges_before": 6,
    "exchanges_after": 5,
    "listings_before": 7,
@@ -1192,86 +1681,48 @@
    "added_to": []
   },
   {
-   "key": "mopub.com",
-   "name": "MoPub",
-   "domain": "mopub.com",
-   "exchanges_before": 3,
-   "exchanges_after": 1,
-   "listings_before": 3,
-   "listings_after": 1,
+   "key": "myfeature.tv",
+   "name": "MyFeature Inc",
+   "domain": "myfeature.tv",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 7,
+   "listings_after": 6,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "movingup.it",
-   "name": "Moving Up s.r.l.",
-   "domain": "movingup.it",
-   "exchanges_before": 14,
-   "exchanges_after": 14,
-   "listings_before": 17,
-   "listings_after": 18,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "mundialmedia.com",
-   "name": "Mundial Media Inc.",
-   "domain": "mundialmedia.com",
+   "key": "name:aditude direct",
+   "name": "Aditude Direct",
+   "domain": "",
    "exchanges_before": 1,
-   "exchanges_after": 2,
+   "exchanges_after": 0,
    "listings_before": 1,
-   "listings_after": 2,
-   "dropped_from": [],
-   "added_to": [
-    "pubmatic.com"
-   ]
-  },
-  {
-   "key": "mupvl67cut-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "mupvl67cut-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
+   "listings_after": 0,
+   "dropped_from": [
+    "amxrtb.com"
+   ],
+   "added_to": []
   },
   {
    "key": "name:africa channel",
    "name": "Africa Channel",
    "domain": "",
-   "exchanges_before": 0,
-   "exchanges_after": 2,
-   "listings_before": 0,
-   "listings_after": 2,
-   "dropped_from": [],
-   "added_to": [
+   "exchanges_before": 2,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
     "sharethrough.com",
     "smartadserver.com"
-   ]
+   ],
+   "added_to": []
   },
   {
-   "key": "name:bluesea",
-   "name": "Bluesea",
-   "domain": "",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "undertone.com"
-   ]
-  },
-  {
-   "key": "name:genius sports",
-   "name": "Genius Sports",
+   "key": "name:gotom",
+   "name": "goTom",
    "domain": "",
    "exchanges_before": 0,
    "exchanges_after": 2,
@@ -1282,82 +1733,28 @@
     "sharethrough.com",
     "smartadserver.com"
    ]
-  },
-  {
-   "key": "name:magicbid",
-   "name": "MAGICBID LLC",
-   "domain": "",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "video.unrulymedia.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "name:unity",
-   "name": "Unity",
-   "domain": "",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "undertone.com"
-   ]
-  },
-  {
-   "key": "nbculatam.com",
-   "name": "NBCu LATAM",
-   "domain": "nbculatam.com",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "freewheel.tv"
-   ],
-   "added_to": []
   },
   {
    "key": "netaddiction.it",
    "name": "Net Addiction",
    "domain": "netaddiction.it",
-   "exchanges_before": 16,
-   "exchanges_after": 13,
-   "listings_before": 16,
-   "listings_after": 13,
-   "dropped_from": [
-    "criteo.com",
-    "ogury.com",
-    "themediagrid.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "netricsales.com",
-   "name": "Netric Sales AB",
-   "domain": "netricsales.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
+   "exchanges_before": 13,
+   "exchanges_after": 14,
+   "listings_before": 13,
+   "listings_after": 14,
    "dropped_from": [],
    "added_to": [
-    "rubiconproject.com"
+    "lijit.com"
    ]
   },
   {
-   "key": "netsprint.eu",
-   "name": "Audience Solutions S.A.",
-   "domain": "netsprint.eu",
-   "exchanges_before": 2,
-   "exchanges_after": 0,
-   "listings_before": 2,
-   "listings_after": 0,
+   "key": "netpoint-media.de",
+   "name": "netpointmediagmbh",
+   "domain": "netpoint-media.de",
+   "exchanges_before": 12,
+   "exchanges_after": 10,
+   "listings_before": 16,
+   "listings_after": 14,
    "dropped_from": [
     "appnexus.com",
     "xandr.com"
@@ -1365,46 +1762,252 @@
    "added_to": []
   },
   {
-   "key": "netstel.pl",
-   "name": "NETSTEL SOFTWARE MARCIN MATUSIAK SP\u00d3\u0141KA JAWNA",
-   "domain": "netstel.pl",
-   "exchanges_before": 0,
+   "key": "neuwo.ai",
+   "name": "Neuwo Oy",
+   "domain": "neuwo.ai",
+   "exchanges_before": 4,
+   "exchanges_after": 5,
+   "listings_before": 4,
+   "listings_after": 5,
+   "dropped_from": [],
+   "added_to": [
+    "indexexchange.com"
+   ]
+  },
+  {
+   "key": "newdreamglobal.com",
+   "name": "New Dream Global",
+   "domain": "newdreamglobal.com",
+   "exchanges_before": 10,
+   "exchanges_after": 9,
+   "listings_before": 10,
+   "listings_after": 9,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "newsusadigital.com",
+   "name": "Media First Network",
+   "domain": "newsusadigital.com",
+   "exchanges_before": 7,
+   "exchanges_after": 6,
+   "listings_before": 8,
+   "listings_after": 7,
+   "dropped_from": [
+    "rubiconproject.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "nextmillennium.com",
+   "name": "Next Millennium Media",
+   "domain": "nextmillennium.com",
+   "exchanges_before": 2,
    "exchanges_after": 1,
-   "listings_before": 0,
+   "listings_before": 2,
    "listings_after": 1,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "nextovp.com",
+   "name": "NextOVP, LLC",
+   "domain": "nextovp.com",
+   "exchanges_before": 4,
+   "exchanges_after": 3,
+   "listings_before": 4,
+   "listings_after": 3,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "nifty.com",
+   "name": "Enhance Inc.",
+   "domain": "nifty.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "nikkansports.com",
+   "name": "NIKKAN SPORTS NEWS Inc.",
+   "domain": "nikkansports.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "nitropay.com",
+   "name": "Overwolf Ltd. d/b/a Nitro",
+   "domain": "nitropay.com",
+   "exchanges_before": 21,
+   "exchanges_after": 22,
+   "listings_before": 31,
+   "listings_after": 32,
+   "dropped_from": [],
+   "added_to": [
+    "ogury.com"
+   ]
+  },
+  {
+   "key": "odeeo.io",
+   "name": "Odeeo",
+   "domain": "odeeo.io",
+   "exchanges_before": 15,
+   "exchanges_after": 15,
+   "listings_before": 21,
+   "listings_after": 20,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "odkmedia.net",
+   "name": "ODK Media, Inc",
+   "domain": "odkmedia.net",
+   "exchanges_before": 3,
+   "exchanges_after": 4,
+   "listings_before": 4,
+   "listings_after": 5,
    "dropped_from": [],
    "added_to": [
     "richaudience.com"
    ]
   },
   {
-   "key": "newormedia.com",
-   "name": "NeworMedia",
-   "domain": "newormedia.com",
-   "exchanges_before": 16,
-   "exchanges_after": 16,
-   "listings_before": 24,
-   "listings_after": 23,
+   "key": "omni-dex.io",
+   "name": "Omnidex",
+   "domain": "omni-dex.io",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
+    "risecodes.com"
+   ]
+  },
+  {
+   "key": "one.co.il",
+   "name": "One.Co.Il",
+   "domain": "one.co.il",
+   "exchanges_before": 4,
+   "exchanges_after": 5,
+   "listings_before": 5,
+   "listings_after": 6,
+   "dropped_from": [],
+   "added_to": [
+    "openx.com"
+   ]
+  },
+  {
+   "key": "opera.com",
+   "name": "Opera",
+   "domain": "opera.com",
+   "exchanges_before": 15,
+   "exchanges_after": 14,
+   "listings_before": 20,
+   "listings_after": 19,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "optidigital.com",
+   "name": "Opti Digital",
+   "domain": "optidigital.com",
+   "exchanges_before": 18,
+   "exchanges_after": 17,
+   "listings_before": 20,
+   "listings_after": 19,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "originmedia.com",
+   "name": "Origin Media, Inc.",
+   "domain": "originmedia.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "orka.tv",
+   "name": "OrkaTV, Inc.",
+   "domain": "orka.tv",
+   "exchanges_before": 12,
+   "exchanges_after": 11,
+   "listings_before": 19,
+   "listings_after": 18,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "osgdigital.net",
+   "name": "ORIGIN SNOW GRAV DIGITALTECHNOLOGY",
+   "domain": "osgdigital.net",
+   "exchanges_before": 4,
+   "exchanges_after": 5,
+   "listings_before": 4,
+   "listings_after": 5,
+   "dropped_from": [],
+   "added_to": [
+    "pubmatic.com"
+   ]
+  },
+  {
+   "key": "panxo.ai",
+   "name": "Panxo Stacks, Inc.",
+   "domain": "panxo.ai",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
+    "loopme.com"
+   ]
+  },
+  {
+   "key": "piemmemedia.it",
+   "name": "Piemme Media",
+   "domain": "piemmemedia.it",
+   "exchanges_before": 12,
+   "exchanges_after": 12,
+   "listings_before": 17,
+   "listings_after": 18,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "nsightvideo.com",
-   "name": "Daily Motion",
-   "domain": "nsightvideo.com",
-   "exchanges_before": 21,
-   "exchanges_after": 22,
-   "listings_before": 37,
-   "listings_after": 38,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
-  },
-  {
-   "key": "obyr.co",
-   "name": "OBYR LTD",
-   "domain": "obyr.co",
+   "key": "pinpoll.com",
+   "name": "Pinpoll GmbH",
+   "domain": "pinpoll.com",
    "exchanges_before": 1,
    "exchanges_after": 0,
    "listings_before": 1,
@@ -1415,254 +2018,270 @@
    "added_to": []
   },
   {
-   "key": "omgstudios.com",
-   "name": "OMG Studios Ltd",
-   "domain": "omgstudios.com",
-   "exchanges_before": 11,
-   "exchanges_after": 12,
-   "listings_before": 14,
-   "listings_after": 16,
-   "dropped_from": [],
-   "added_to": [
-    "smartadserver.com"
-   ]
-  },
-  {
-   "key": "onlinemediasolutions.com",
-   "name": "Knockout Digital",
-   "domain": "onlinemediasolutions.com",
-   "exchanges_before": 20,
-   "exchanges_after": 21,
-   "listings_before": 27,
-   "listings_after": 28,
-   "dropped_from": [],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "onomagic.com",
-   "name": "Onomagic",
-   "domain": "onomagic.com",
-   "exchanges_before": 14,
-   "exchanges_after": 14,
-   "listings_before": 20,
-   "listings_after": 21,
-   "dropped_from": [
-    "rubiconproject.com"
-   ],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "pandot.tv",
-   "name": "Pandot.tv",
-   "domain": "pandot.tv",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "triplelift.com"
-   ]
-  },
-  {
-   "key": "pbnx.com",
-   "name": "Pbnx",
-   "domain": "pbnx.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "pgammedia.com",
-   "name": "PGAM Media",
-   "domain": "pgammedia.com",
-   "exchanges_before": 11,
-   "exchanges_after": 12,
-   "listings_before": 13,
+   "key": "pixfuture.com",
+   "name": "PixFuture Media Inc.",
+   "domain": "pixfuture.com",
+   "exchanges_before": 10,
+   "exchanges_after": 10,
+   "listings_before": 15,
    "listings_after": 14,
    "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "platform-id.jp",
+   "name": "Brainy.inc",
+   "domain": "platform-id.jp",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
    "added_to": [
-    "triplelift.com"
+    "rubiconproject.com"
    ]
   },
   {
    "key": "playdigo.com",
    "name": "Playdigo Inc.",
    "domain": "playdigo.com",
-   "exchanges_before": 21,
+   "exchanges_before": 19,
    "exchanges_after": 20,
-   "listings_before": 28,
-   "listings_after": 27,
-   "dropped_from": [
-    "inmobi.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "plista.com",
-   "name": "Plista Germany, Switzerland and Austria",
-   "domain": "plista.com",
-   "exchanges_before": 2,
-   "exchanges_after": 2,
-   "listings_before": 8,
-   "listings_after": 6,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "prensaiberica.es",
-   "name": "Prensa Iberica",
-   "domain": "prensaiberica.es",
-   "exchanges_before": 6,
-   "exchanges_after": 5,
-   "listings_before": 8,
-   "listings_after": 7,
-   "dropped_from": [
-    "ogury.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "prequel.tv",
-   "name": "Prequel",
-   "domain": "prequel.tv",
-   "exchanges_before": 10,
-   "exchanges_after": 8,
-   "listings_before": 15,
-   "listings_after": 13,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "primis.tech",
-   "name": "Primis",
-   "domain": "primis.tech",
-   "exchanges_before": 22,
-   "exchanges_after": 22,
-   "listings_before": 42,
-   "listings_after": 44,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "profenx.com",
-   "name": "Profenx.",
-   "domain": "profenx.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
+   "listings_before": 26,
+   "listings_after": 26,
    "dropped_from": [],
    "added_to": [
     "seedtag.com"
    ]
+  },
+  {
+   "key": "playerwon.com",
+   "name": "Simulmedia, Inc",
+   "domain": "playerwon.com",
+   "exchanges_before": 3,
+   "exchanges_after": 2,
+   "listings_before": 3,
+   "listings_after": 2,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "playwire.com",
+   "name": "Playwire LLC",
+   "domain": "playwire.com",
+   "exchanges_before": 27,
+   "exchanges_after": 27,
+   "listings_before": 60,
+   "listings_after": 59,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "pmc.com",
+   "name": "SheMedia",
+   "domain": "pmc.com",
+   "exchanges_before": 24,
+   "exchanges_after": 24,
+   "listings_before": 41,
+   "listings_after": 42,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "prismamedia.com",
+   "name": "Prisma Media",
+   "domain": "prismamedia.com",
+   "exchanges_before": 18,
+   "exchanges_after": 18,
+   "listings_before": 58,
+   "listings_after": 55,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "pubcircle.ai",
+   "name": "Pubcircle (Axis Corp. Ltd)",
+   "domain": "pubcircle.ai",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "pubeasy.io",
+   "name": "Pubeasy, Inc.",
+   "domain": "pubeasy.io",
+   "exchanges_before": 11,
+   "exchanges_after": 12,
+   "listings_before": 11,
+   "listings_after": 12,
+   "dropped_from": [],
+   "added_to": [
+    "loopme.com"
+   ]
+  },
+  {
+   "key": "publift.com",
+   "name": "Publift",
+   "domain": "publift.com",
+   "exchanges_before": 26,
+   "exchanges_after": 26,
+   "listings_before": 160,
+   "listings_after": 159,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "publir.com",
+   "name": "Integer Media LLC",
+   "domain": "publir.com",
+   "exchanges_before": 16,
+   "exchanges_after": 15,
+   "listings_before": 34,
+   "listings_after": 33,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "pubsfusion.com",
+   "name": "Pubs Fusion Private Limited",
+   "domain": "pubsfusion.com",
+   "exchanges_before": 4,
+   "exchanges_after": 5,
+   "listings_before": 4,
+   "listings_after": 5,
+   "dropped_from": [],
+   "added_to": [
+    "ogury.com"
+   ]
+  },
+  {
+   "key": "pubstack.com",
+   "name": "Pubstack",
+   "domain": "pubstack.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "amxrtb.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "pubstack.io",
+   "name": "Pubstack",
+   "domain": "pubstack.io",
+   "exchanges_before": 19,
+   "exchanges_after": 20,
+   "listings_before": 20,
+   "listings_after": 21,
+   "dropped_from": [],
+   "added_to": [
+    "amxrtb.com"
+   ]
+  },
+  {
+   "key": "pubx.ai",
+   "name": "PubX AI LTD",
+   "domain": "pubx.ai",
+   "exchanges_before": 7,
+   "exchanges_after": 8,
+   "listings_before": 7,
+   "listings_after": 8,
+   "dropped_from": [],
+   "added_to": [
+    "richaudience.com"
+   ]
+  },
+  {
+   "key": "pwr-ads.com",
+   "name": "Power Ads",
+   "domain": "pwr-ads.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "triplelift.com"
+   ],
+   "added_to": []
   },
   {
    "key": "pwr-games.com",
    "name": "PWR GLOBAL MEDIA PTE. LTD.",
    "domain": "pwr-games.com",
-   "exchanges_before": 12,
+   "exchanges_before": 13,
    "exchanges_after": 13,
-   "listings_before": 15,
-   "listings_after": 16,
+   "listings_before": 16,
+   "listings_after": 17,
    "dropped_from": [],
-   "added_to": [
-    "onetag.com"
-   ]
+   "added_to": []
   },
   {
-   "key": "qortex.ai",
-   "name": "Qortex",
-   "domain": "qortex.ai",
-   "exchanges_before": 6,
-   "exchanges_after": 4,
-   "listings_before": 6,
-   "listings_after": 4,
+   "key": "quartermedia.de",
+   "name": "QUARTER MEDIA Technologies GmbH",
+   "domain": "quartermedia.de",
+   "exchanges_before": 17,
+   "exchanges_after": 17,
+   "listings_before": 20,
+   "listings_after": 21,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "rbapubliventas.com",
+   "name": "Ediciones RBA",
+   "domain": "rbapubliventas.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "reachwise.tv",
-   "name": "Reachwise.tv",
-   "domain": "reachwise.tv",
+   "key": "refinery.com",
+   "name": "Refinery89.com",
+   "domain": "refinery.com",
    "exchanges_before": 1,
-   "exchanges_after": 3,
-   "listings_before": 1,
-   "listings_after": 3,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "redmediaplus.co.uk",
-   "name": "Red Media Plus",
-   "domain": "redmediaplus.co.uk",
-   "exchanges_before": 0,
    "exchanges_after": 1,
-   "listings_before": 0,
+   "listings_before": 2,
    "listings_after": 1,
    "dropped_from": [],
-   "added_to": [
-    "seedtag.com"
-   ]
-  },
-  {
-   "key": "reklamstore.com",
-   "name": "RS INTERNET PAZARLAMA A.S.",
-   "domain": "reklamstore.com",
-   "exchanges_before": 5,
-   "exchanges_after": 3,
-   "listings_before": 5,
-   "listings_after": 3,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
    "added_to": []
   },
   {
-   "key": "revealon.media",
-   "name": "Revealon Media",
-   "domain": "revealon.media",
-   "exchanges_before": 7,
-   "exchanges_after": 10,
-   "listings_before": 7,
-   "listings_after": 10,
+   "key": "refinery89.com",
+   "name": "Refinery89 [HB]",
+   "domain": "refinery89.com",
+   "exchanges_before": 25,
+   "exchanges_after": 25,
+   "listings_before": 51,
+   "listings_after": 49,
    "dropped_from": [],
-   "added_to": [
-    "criteo.com",
-    "themediagrid.com",
-    "triplelift.com"
-   ]
+   "added_to": []
   },
   {
-   "key": "revenuemaker.es",
-   "name": "Jetlaging S.L.",
-   "domain": "revenuemaker.es",
-   "exchanges_before": 16,
-   "exchanges_after": 14,
-   "listings_before": 18,
-   "listings_after": 16,
+   "key": "renovi.io",
+   "name": "Renovi Limited",
+   "domain": "renovi.io",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
    "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
+    "media.net"
    ],
    "added_to": []
   },
@@ -1670,350 +2289,253 @@
    "key": "ringier-advertising.ch",
    "name": "Ringier AG",
    "domain": "ringier-advertising.ch",
-   "exchanges_before": 1,
-   "exchanges_after": 4,
-   "listings_before": 1,
-   "listings_after": 4,
+   "exchanges_before": 4,
+   "exchanges_after": 6,
+   "listings_before": 4,
+   "listings_after": 6,
    "dropped_from": [],
    "added_to": [
-    "appnexus.com",
-    "kargo.com",
-    "xandr.com"
+    "sharethrough.com",
+    "smartadserver.com"
    ]
   },
   {
    "key": "risecodes.com",
    "name": "Rise",
    "domain": "risecodes.com",
-   "exchanges_before": 28,
-   "exchanges_after": 29,
-   "listings_before": 45,
-   "listings_after": 46,
+   "exchanges_before": 27,
+   "exchanges_after": 27,
+   "listings_before": 44,
+   "listings_after": 43,
    "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "roxot.com",
-   "name": "Roxot LLC",
-   "domain": "roxot.com",
-   "exchanges_before": 4,
-   "exchanges_after": 2,
-   "listings_before": 4,
-   "listings_after": 2,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
    "added_to": []
   },
   {
-   "key": "samaa.tv",
-   "name": "Bramerz",
-   "domain": "samaa.tv",
-   "exchanges_before": 0,
+   "key": "risemediagroup.co.uk",
+   "name": "Altura Advertising Ltd",
+   "domain": "risemediagroup.co.uk",
+   "exchanges_before": 2,
    "exchanges_after": 1,
-   "listings_before": 0,
+   "listings_before": 2,
    "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
-  },
-  {
-   "key": "selectmedia.asia",
-   "name": "Select Media Asia",
-   "domain": "selectmedia.asia",
-   "exchanges_before": 14,
-   "exchanges_after": 16,
-   "listings_before": 21,
-   "listings_after": 23,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "sellwild.com",
-   "name": "Antengo Inc.",
-   "domain": "sellwild.com",
-   "exchanges_before": 13,
-   "exchanges_after": 11,
-   "listings_before": 14,
-   "listings_after": 12,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "sharethrough.com",
-   "name": "Sharethrough, Inc",
-   "domain": "sharethrough.com",
-   "exchanges_before": 8,
-   "exchanges_after": 6,
-   "listings_before": 9,
-   "listings_after": 7,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "shinka.io",
-   "name": "Auth Consulting Limited t/a Shinka",
-   "domain": "shinka.io",
-   "exchanges_before": 11,
-   "exchanges_after": 10,
-   "listings_before": 13,
-   "listings_after": 10,
    "dropped_from": [
     "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "sky.com",
-   "name": "Sky UK Limited",
-   "domain": "sky.com",
-   "exchanges_before": 3,
-   "exchanges_after": 4,
-   "listings_before": 5,
-   "listings_after": 6,
-   "dropped_from": [],
-   "added_to": [
-    "video.unrulymedia.com"
-   ]
-  },
-  {
-   "key": "skymedia.co.uk",
-   "name": "Sky Media",
-   "domain": "skymedia.co.uk",
+   "key": "rocking.gr",
+   "name": "Rocking.gr",
+   "domain": "rocking.gr",
    "exchanges_before": 1,
    "exchanges_after": 0,
    "listings_before": 1,
    "listings_after": 0,
-   "dropped_from": [
-    "video.unrulymedia.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "smaato.com",
-   "name": "Smaato",
-   "domain": "smaato.com",
-   "exchanges_before": 18,
-   "exchanges_after": 19,
-   "listings_before": 29,
-   "listings_after": 30,
-   "dropped_from": [],
-   "added_to": [
-    "undertone.com"
-   ]
-  },
-  {
-   "key": "smartadserver.com",
-   "name": "SmartAdserver SSP Banner",
-   "domain": "smartadserver.com",
-   "exchanges_before": 13,
-   "exchanges_after": 13,
-   "listings_before": 20,
-   "listings_after": 19,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "smilewanted.com",
-   "name": "Smilewanted",
-   "domain": "smilewanted.com",
-   "exchanges_before": 20,
-   "exchanges_after": 20,
-   "listings_before": 31,
-   "listings_after": 30,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "smoot.ai",
-   "name": "Smoot",
-   "domain": "smoot.ai",
-   "exchanges_before": 7,
-   "exchanges_after": 8,
-   "listings_before": 9,
-   "listings_after": 10,
-   "dropped_from": [],
-   "added_to": [
-    "seedtag.com"
-   ]
-  },
-  {
-   "key": "smxads.com",
-   "name": "Smxads",
-   "domain": "smxads.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "streamlyn.com",
-   "name": "Streamlyn Media [HB]",
-   "domain": "streamlyn.com",
-   "exchanges_before": 6,
-   "exchanges_after": 5,
-   "listings_before": 9,
-   "listings_after": 8,
    "dropped_from": [
     "onetag.com"
    ],
    "added_to": []
   },
   {
-   "key": "supership.jp",
-   "name": "Supership Inc.",
-   "domain": "supership.jp",
-   "exchanges_before": 3,
-   "exchanges_after": 1,
-   "listings_before": 5,
-   "listings_after": 3,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "taptica.com",
-   "name": "Taptica International Ltd.",
-   "domain": "taptica.com",
-   "exchanges_before": 2,
-   "exchanges_after": 0,
-   "listings_before": 2,
-   "listings_after": 0,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "thebrave.io",
-   "name": "Brave",
-   "domain": "thebrave.io",
-   "exchanges_before": 20,
-   "exchanges_after": 20,
-   "listings_before": 34,
-   "listings_after": 35,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "thehindu.com",
-   "name": "The Hindu Group of Publishing",
-   "domain": "thehindu.com",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "inmobi.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "thesoul.group",
-   "name": "ADME (CY) LTD",
-   "domain": "thesoul.group",
-   "exchanges_before": 1,
-   "exchanges_after": 0,
-   "listings_before": 1,
-   "listings_after": 0,
-   "dropped_from": [
-    "ogury.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "thunder-monetize.ai",
-   "name": "Thunder Monetization Pte. Ltd.",
-   "domain": "thunder-monetize.ai",
-   "exchanges_before": 2,
-   "exchanges_after": 5,
-   "listings_before": 2,
+   "key": "safex.tv",
+   "name": "Filmzie,a.s.",
+   "domain": "safex.tv",
+   "exchanges_before": 7,
+   "exchanges_after": 4,
+   "listings_before": 8,
    "listings_after": 5,
-   "dropped_from": [],
-   "added_to": [
-    "loopme.com",
-    "video.unrulymedia.com",
-    "yieldmo.com"
-   ]
-  },
-  {
-   "key": "thunder-monetize.com",
-   "name": "Thunder PTE",
-   "domain": "thunder-monetize.com",
-   "exchanges_before": 23,
-   "exchanges_after": 20,
-   "listings_before": 54,
-   "listings_after": 48,
    "dropped_from": [
-    "onetag.com",
-    "video.unrulymedia.com",
-    "yieldmo.com"
+    "appnexus.com",
+    "seedtag.com",
+    "xandr.com"
    ],
    "added_to": []
   },
   {
-   "key": "thunder-monetize.io",
-   "name": "HONGKONG THUNDER SOLUTION LIMITED",
-   "domain": "thunder-monetize.io",
-   "exchanges_before": 3,
-   "exchanges_after": 6,
-   "listings_before": 3,
-   "listings_after": 6,
+   "key": "screencore.io",
+   "name": "Screencore",
+   "domain": "screencore.io",
+   "exchanges_before": 5,
+   "exchanges_after": 5,
+   "listings_before": 9,
+   "listings_after": 7,
    "dropped_from": [],
-   "added_to": [
-    "onetag.com",
-    "video.unrulymedia.com",
-    "yieldmo.com"
-   ]
+   "added_to": []
   },
   {
-   "key": "tolocal.nl",
-   "name": "ToLocal BV",
-   "domain": "tolocal.nl",
+   "key": "screenil.com",
+   "name": "ALBERT D. MATALON CO LTD",
+   "domain": "screenil.com",
    "exchanges_before": 4,
    "exchanges_after": 3,
-   "listings_before": 4,
-   "listings_after": 3,
+   "listings_before": 5,
+   "listings_after": 4,
    "dropped_from": [
-    "rubiconproject.com"
+    "media.net"
    ],
    "added_to": []
   },
   {
-   "key": "toponad.net",
-   "name": "ASCENT PRO TECHNOLOGY LIMITED",
-   "domain": "toponad.net",
-   "exchanges_before": 4,
-   "exchanges_after": 4,
-   "listings_before": 4,
-   "listings_after": 5,
+   "key": "setupad.com",
+   "name": "Setupad",
+   "domain": "setupad.com",
+   "exchanges_before": 17,
+   "exchanges_after": 17,
+   "listings_before": 25,
+   "listings_after": 24,
    "dropped_from": [],
    "added_to": []
   },
   {
-   "key": "traffic-hut.com",
-   "name": "Traffic Hut LTD",
-   "domain": "traffic-hut.com",
+   "key": "shogakukan.co.jp",
+   "name": "Shogakukan Inc.",
+   "domain": "shogakukan.co.jp",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "simplymediagroup.co.uk",
+   "name": "Simply Media Group Limited",
+   "domain": "simplymediagroup.co.uk",
+   "exchanges_before": 3,
+   "exchanges_after": 4,
+   "listings_before": 3,
+   "listings_after": 4,
+   "dropped_from": [],
+   "added_to": [
+    "rubiconproject.com"
+   ]
+  },
+  {
+   "key": "smartivi.ai",
+   "name": "Smartivi Inc",
+   "domain": "smartivi.ai",
+   "exchanges_before": 4,
+   "exchanges_after": 5,
+   "listings_before": 4,
+   "listings_after": 5,
+   "dropped_from": [],
+   "added_to": [
+    "triplelift.com"
+   ]
+  },
+  {
+   "key": "socialgamemedia.com",
+   "name": "Social Game Media LLC",
+   "domain": "socialgamemedia.com",
+   "exchanges_before": 2,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "appnexus.com",
+    "xandr.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "softonic.com",
+   "name": "Softonic",
+   "domain": "softonic.com",
+   "exchanges_before": 10,
+   "exchanges_after": 8,
+   "listings_before": 20,
+   "listings_after": 18,
+   "dropped_from": [
+    "appnexus.com",
+    "xandr.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "sporcle.com",
+   "name": "Media Tradecraft Sporcle, Inc",
+   "domain": "sporcle.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "sportshabit.com",
+   "name": "SportsHabit",
+   "domain": "sportshabit.com",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "springserve.com",
+   "name": "Springserve",
+   "domain": "springserve.com",
+   "exchanges_before": 10,
+   "exchanges_after": 9,
+   "listings_before": 14,
+   "listings_after": 13,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "stnvideo.com",
+   "name": "STN Video",
+   "domain": "stnvideo.com",
+   "exchanges_before": 21,
+   "exchanges_after": 20,
+   "listings_before": 26,
+   "listings_after": 25,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "tagadamedia.com",
+   "name": "TAGADAMEDIA",
+   "domain": "tagadamedia.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "taurusx.com",
+   "name": "Taurusx",
+   "domain": "taurusx.com",
+   "exchanges_before": 12,
+   "exchanges_after": 14,
+   "listings_before": 15,
+   "listings_after": 17,
+   "dropped_from": [],
+   "added_to": [
+    "sharethrough.com",
+    "smartadserver.com"
+   ]
+  },
+  {
+   "key": "teqfire.com",
+   "name": "Teqfire",
+   "domain": "teqfire.com",
    "exchanges_before": 1,
    "exchanges_after": 2,
    "listings_before": 1,
@@ -2024,150 +2546,167 @@
    ]
   },
   {
-   "key": "tri-table.com",
-   "name": "Tri-table Sp. z o.o.",
-   "domain": "tri-table.com",
-   "exchanges_before": 3,
-   "exchanges_after": 4,
-   "listings_before": 3,
-   "listings_after": 4,
-   "dropped_from": [],
-   "added_to": [
-    "richaudience.com"
-   ]
-  },
-  {
-   "key": "triadretail.com",
-   "name": "Triad Digital Media LLC d/b/a Triad Retail Media",
-   "domain": "triadretail.com",
+   "key": "testseite.de",
+   "name": "DRA Derya Aksu",
+   "domain": "testseite.de",
    "exchanges_before": 1,
-   "exchanges_after": 1,
+   "exchanges_after": 0,
    "listings_before": 1,
-   "listings_after": 2,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "trioninteractive.com",
-   "name": "Trion Interactive",
-   "domain": "trioninteractive.com",
-   "exchanges_before": 5,
-   "exchanges_after": 3,
-   "listings_before": 5,
-   "listings_after": 3,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "universalplus.com",
-   "name": "NBCu LATAM",
-   "domain": "universalplus.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "freewheel.tv"
-   ]
-  },
-  {
-   "key": "venatus.com",
-   "name": "Venatus Media [HB]",
-   "domain": "venatus.com",
-   "exchanges_before": 28,
-   "exchanges_after": 27,
-   "listings_before": 45,
-   "listings_after": 44,
+   "listings_after": 0,
    "dropped_from": [
     "ogury.com"
    ],
    "added_to": []
   },
   {
-   "key": "verve.com",
-   "name": "Verve",
-   "domain": "verve.com",
-   "exchanges_before": 8,
-   "exchanges_after": 8,
-   "listings_before": 12,
-   "listings_after": 13,
-   "dropped_from": [],
-   "added_to": []
-  },
-  {
-   "key": "videobyte.com",
-   "name": "Kargo Global LLC",
-   "domain": "videobyte.com",
-   "exchanges_before": 6,
-   "exchanges_after": 4,
-   "listings_before": 6,
-   "listings_after": 4,
-   "dropped_from": [
-    "appnexus.com",
-    "xandr.com"
-   ],
-   "added_to": []
-  },
-  {
-   "key": "vq7uj4vy7h-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "vq7uj4vy7h-thunder-monetize.com",
+   "key": "theafricachannel.com",
+   "name": "The Africa Channel, Inc",
+   "domain": "theafricachannel.com",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
    "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com"
+    "triplelift.com"
    ]
   },
   {
-   "key": "vrtcal.com",
-   "name": "VRTCAL",
-   "domain": "vrtcal.com",
-   "exchanges_before": 15,
-   "exchanges_after": 16,
-   "listings_before": 21,
-   "listings_after": 22,
+   "key": "theardent.group",
+   "name": "Ardent Group",
+   "domain": "theardent.group",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "thunder-monetize.ai",
+   "name": "Thunder Monetize - App - Direct",
+   "domain": "thunder-monetize.ai",
+   "exchanges_before": 4,
+   "exchanges_after": 6,
+   "listings_before": 4,
+   "listings_after": 6,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com"
+    "criteo.com",
+    "themediagrid.com"
    ]
   },
   {
-   "key": "waardex.com",
-   "name": "Waardex App",
-   "domain": "waardex.com",
-   "exchanges_before": 7,
-   "exchanges_after": 6,
+   "key": "thunder-monetize.com",
+   "name": "Thunder PTE",
+   "domain": "thunder-monetize.com",
+   "exchanges_before": 19,
+   "exchanges_after": 21,
+   "listings_before": 46,
+   "listings_after": 48,
+   "dropped_from": [],
+   "added_to": [
+    "nativo.com",
+    "ogury.com"
+   ]
+  },
+  {
+   "key": "thunder-monetize.io",
+   "name": "HONGKONG THUNDER SOLUTION LIMITED",
+   "domain": "thunder-monetize.io",
+   "exchanges_before": 5,
+   "exchanges_after": 4,
+   "listings_before": 5,
+   "listings_after": 4,
+   "dropped_from": [
+    "nativo.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "tolocal.nl",
+   "name": "ToLocal BV",
+   "domain": "tolocal.nl",
+   "exchanges_before": 3,
+   "exchanges_after": 4,
+   "listings_before": 3,
+   "listings_after": 4,
+   "dropped_from": [],
+   "added_to": [
+    "rubiconproject.com"
+   ]
+  },
+  {
+   "key": "tredio.io",
+   "name": "Coresibo LTD",
+   "domain": "tredio.io",
+   "exchanges_before": 11,
+   "exchanges_after": 10,
+   "listings_before": 16,
+   "listings_after": 15,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "trinityaudio.ai",
+   "name": "Trinity Audio [HB]",
+   "domain": "trinityaudio.ai",
+   "exchanges_before": 9,
+   "exchanges_after": 8,
    "listings_before": 11,
    "listings_after": 10,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "tron.network",
+   "name": "TronTV",
+   "domain": "tron.network",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
    "dropped_from": [
     "onetag.com"
    ],
    "added_to": []
   },
   {
-   "key": "wcv6y5naqi-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "wcv6y5naqi-thunder-monetize.com",
+   "key": "trustedstack.com",
+   "name": "Trusted Stack",
+   "domain": "trustedstack.com",
+   "exchanges_before": 10,
+   "exchanges_after": 11,
+   "listings_before": 15,
+   "listings_after": 16,
+   "dropped_from": [],
+   "added_to": [
+    "smaato.com"
+   ]
+  },
+  {
+   "key": "turkticaret.net",
+   "name": "Turkticaret.net",
+   "domain": "turkticaret.net",
    "exchanges_before": 0,
    "exchanges_after": 1,
    "listings_before": 0,
    "listings_after": 1,
    "dropped_from": [],
    "added_to": [
-    "improvedigital.com"
+    "rubiconproject.com"
    ]
   },
   {
-   "key": "webads.co.uk",
-   "name": "WebAds UK",
-   "domain": "webads.co.uk",
+   "key": "uk.collective.com",
+   "name": "Collective Exchange (UK)",
+   "domain": "uk.collective.com",
    "exchanges_before": 2,
    "exchanges_after": 0,
    "listings_before": 2,
@@ -2179,15 +2718,232 @@
    "added_to": []
   },
   {
-   "key": "winvid.tv",
-   "name": "Winvid TV",
-   "domain": "winvid.tv",
+   "key": "unibots.in",
+   "name": "Somo Media LLC",
+   "domain": "unibots.in",
+   "exchanges_before": 7,
+   "exchanges_after": 5,
+   "listings_before": 15,
+   "listings_after": 13,
+   "dropped_from": [
+    "appnexus.com",
+    "xandr.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "usaheaven.com",
+   "name": "cloudren.net",
+   "domain": "usaheaven.com",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "seedtag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "vdo.ai",
+   "name": "Zero 1 Inc.",
+   "domain": "vdo.ai",
+   "exchanges_before": 13,
+   "exchanges_after": 13,
+   "listings_before": 16,
+   "listings_after": 14,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "venatus.com",
+   "name": "Venatus Media [HB]",
+   "domain": "venatus.com",
+   "exchanges_before": 27,
+   "exchanges_after": 27,
+   "listings_before": 44,
+   "listings_after": 43,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "verticalscope.com",
+   "name": "Hometalk",
+   "domain": "verticalscope.com",
    "exchanges_before": 5,
    "exchanges_after": 4,
-   "listings_before": 8,
-   "listings_after": 7,
+   "listings_before": 6,
+   "listings_after": 5,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "vi.ai",
+   "name": "video intelligence AG",
+   "domain": "vi.ai",
+   "exchanges_before": 11,
+   "exchanges_after": 10,
+   "listings_before": 15,
+   "listings_after": 14,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "viber.com",
+   "name": "Viber Media SARL",
+   "domain": "viber.com",
+   "exchanges_before": 2,
+   "exchanges_after": 3,
+   "listings_before": 2,
+   "listings_after": 3,
+   "dropped_from": [],
+   "added_to": [
+    "inmobi.com"
+   ]
+  },
+  {
+   "key": "viewnexa.com",
+   "name": "BitCentral Inc.",
+   "domain": "viewnexa.com",
+   "exchanges_before": 3,
+   "exchanges_after": 2,
+   "listings_before": 3,
+   "listings_after": 2,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "vimay.group",
+   "name": "VimayX",
+   "domain": "vimay.group",
+   "exchanges_before": 1,
+   "exchanges_after": 0,
+   "listings_before": 1,
+   "listings_after": 0,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "vivino.com",
+   "name": "Influent Media",
+   "domain": "vivino.com",
+   "exchanges_before": 1,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": []
+  },
+  {
+   "key": "vodiomedia.com",
+   "name": "Pivology ltd",
+   "domain": "vodiomedia.com",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [
+    "pubmatic.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "voisetech.com",
+   "name": "Voise Tech LTD",
+   "domain": "voisetech.com",
+   "exchanges_before": 19,
+   "exchanges_after": 18,
+   "listings_before": 24,
+   "listings_after": 23,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "webads.it",
+   "name": "Webads It",
+   "domain": "webads.it",
+   "exchanges_before": 5,
+   "exchanges_after": 6,
+   "listings_before": 5,
+   "listings_after": 6,
+   "dropped_from": [],
+   "added_to": [
+    "onetag.com"
+   ]
+  },
+  {
+   "key": "webedia-group.de",
+   "name": "Webedia GmbH",
+   "domain": "webedia-group.de",
+   "exchanges_before": 2,
+   "exchanges_after": 1,
+   "listings_before": 2,
+   "listings_after": 1,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "westseven.media",
+   "name": "West Seven",
+   "domain": "westseven.media",
+   "exchanges_before": 9,
+   "exchanges_after": 8,
+   "listings_before": 10,
+   "listings_after": 9,
    "dropped_from": [
     "onetag.com"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "whenevermedia.com",
+   "name": "WheneverMediaLtd",
+   "domain": "whenevermedia.com",
+   "exchanges_before": 5,
+   "exchanges_after": 4,
+   "listings_before": 9,
+   "listings_after": 8,
+   "dropped_from": [
+    "media.net"
+   ],
+   "added_to": []
+  },
+  {
+   "key": "whtvr.ai",
+   "name": "NDTV",
+   "domain": "whtvr.ai",
+   "exchanges_before": 0,
+   "exchanges_after": 1,
+   "listings_before": 0,
+   "listings_after": 1,
+   "dropped_from": [],
+   "added_to": [
+    "pubmatic.com"
+   ]
+  },
+  {
+   "key": "windowsight.com",
+   "name": "windowsighttest",
+   "domain": "windowsight.com",
+   "exchanges_before": 2,
+   "exchanges_after": 0,
+   "listings_before": 2,
+   "listings_after": 0,
+   "dropped_from": [
+    "sharethrough.com",
+    "smartadserver.com"
    ],
    "added_to": []
   },
@@ -2195,54 +2951,28 @@
    "key": "wovenwomensnetwork.com",
    "name": "Woven Womens Network",
    "domain": "wovenwomensnetwork.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
+   "exchanges_before": 1,
+   "exchanges_after": 2,
+   "listings_before": 1,
+   "listings_after": 2,
    "dropped_from": [],
    "added_to": [
-    "onetag.com"
+    "richaudience.com"
    ]
   },
   {
-   "key": "wurl.com",
-   "name": "Wurl",
-   "domain": "wurl.com",
-   "exchanges_before": 16,
-   "exchanges_after": 18,
-   "listings_before": 28,
+   "key": "xapads.com",
+   "name": "Xapads Media Ltd",
+   "domain": "xapads.com",
+   "exchanges_before": 19,
+   "exchanges_after": 17,
+   "listings_before": 32,
    "listings_after": 30,
-   "dropped_from": [],
-   "added_to": [
-    "appnexus.com",
-    "xandr.com"
-   ]
-  },
-  {
-   "key": "xum7e5wsh7-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "xum7e5wsh7-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
-  },
-  {
-   "key": "xx7abxhlal-thunder-monetize.com",
-   "name": "HongKong Thunder Solution Limited",
-   "domain": "xx7abxhlal-thunder-monetize.com",
-   "exchanges_before": 0,
-   "exchanges_after": 1,
-   "listings_before": 0,
-   "listings_after": 1,
-   "dropped_from": [],
-   "added_to": [
-    "improvedigital.com"
-   ]
+   "dropped_from": [
+    "media.net",
+    "onetag.com"
+   ],
+   "added_to": []
   },
   {
    "key": "yourbow.com",
@@ -2250,175 +2980,172 @@
    "domain": "yourbow.com",
    "exchanges_before": 19,
    "exchanges_after": 19,
-   "listings_before": 199,
-   "listings_after": 200,
+   "listings_before": 200,
+   "listings_after": 199,
    "dropped_from": [],
    "added_to": []
-  },
-  {
-   "key": "zedo.com",
-   "name": "ZEDO, Inc.",
-   "domain": "zedo.com",
-   "exchanges_before": 3,
-   "exchanges_after": 4,
-   "listings_before": 4,
-   "listings_after": 5,
-   "dropped_from": [],
-   "added_to": [
-    "rubiconproject.com"
-   ]
   }
  ],
  "exchanges": [
   {
    "exchange": "amxrtb.com",
-   "before": 635,
-   "after": 636
+   "before": 636,
+   "after": 637
   },
   {
    "exchange": "appnexus.com",
-   "before": 1415,
-   "after": 1255
+   "before": 1255,
+   "after": 1192
+  },
+  {
+   "exchange": "blis.com",
+   "before": 94,
+   "after": 95
   },
   {
    "exchange": "connatix.com",
-   "before": 1312,
-   "after": 1315
-  },
-  {
-   "exchange": "contextweb.com",
-   "before": 35,
-   "after": 34
-  },
-  {
-   "exchange": "conversantmedia.com",
-   "before": 1126,
-   "after": 1128
+   "before": 1315,
+   "after": 1317
   },
   {
    "exchange": "criteo.com",
-   "before": 1707,
-   "after": 1705
+   "before": 1705,
+   "after": 1707
+  },
+  {
+   "exchange": "emxdgt.com",
+   "before": 202,
+   "after": 186
   },
   {
    "exchange": "freewheel.tv",
-   "before": 1882,
-   "after": 1884
+   "before": 1884,
+   "after": 1885
   },
   {
    "exchange": "gumgum.com",
-   "before": 599,
-   "after": 600
+   "before": 600,
+   "after": 597
   },
   {
    "exchange": "improvedigital.com",
-   "before": 20127,
-   "after": 20472
+   "before": 20472,
+   "after": 20295
   },
   {
    "exchange": "indexexchange.com",
-   "before": 4049,
-   "after": 4051
+   "before": 4051,
+   "after": 4053
   },
   {
    "exchange": "inmobi.com",
-   "before": 3237,
-   "after": 3252
-  },
-  {
-   "exchange": "lijit.com",
-   "before": 7364,
-   "after": 7365
+   "before": 3252,
+   "after": 3262
   },
   {
    "exchange": "loopme.com",
-   "before": 8646,
-   "after": 8719
+   "before": 8719,
+   "after": 8836
   },
   {
    "exchange": "media.net",
-   "before": 2850,
-   "after": 2852
+   "before": 2852,
+   "after": 2274
   },
   {
    "exchange": "nativo.com",
-   "before": 980,
-   "after": 981
+   "before": 981,
+   "after": 984
+  },
+  {
+   "exchange": "ogury.com",
+   "before": 864,
+   "after": 872
   },
   {
    "exchange": "onetag.com",
-   "before": 2358,
-   "after": 2366
+   "before": 2366,
+   "after": 2371
   },
   {
    "exchange": "openx.com",
-   "before": 8134,
-   "after": 8188
+   "before": 8188,
+   "after": 8240
   },
   {
    "exchange": "pubmatic.com",
-   "before": 6542,
-   "after": 6551
+   "before": 6551,
+   "after": 6559
   },
   {
    "exchange": "richaudience.com",
-   "before": 1415,
-   "after": 1425
+   "before": 1425,
+   "after": 1434
   },
   {
    "exchange": "risecodes.com",
-   "before": 359,
-   "after": 362
+   "before": 362,
+   "after": 365
   },
   {
    "exchange": "rubiconproject.com",
-   "before": 3308,
-   "after": 3348
+   "before": 3348,
+   "after": 3362
   },
   {
    "exchange": "seedtag.com",
-   "before": 1171,
-   "after": 1180
+   "before": 1180,
+   "after": 1105
+  },
+  {
+   "exchange": "sharethrough.com",
+   "before": 5240,
+   "after": 5246
   },
   {
    "exchange": "smaato.com",
-   "before": 2821,
-   "after": 2555
+   "before": 2555,
+   "after": 2194
   },
   {
    "exchange": "smartadserver.com",
-   "before": 2738,
-   "after": 2737
+   "before": 2737,
+   "after": 2744
   },
   {
    "exchange": "teads.tv",
-   "before": 4029,
-   "after": 4031
+   "before": 4031,
+   "after": 4034
   },
   {
    "exchange": "themediagrid.com",
-   "before": 1707,
-   "after": 1705
+   "before": 1705,
+   "after": 1707
   },
   {
    "exchange": "triplelift.com",
-   "before": 8013,
-   "after": 8042
+   "before": 8042,
+   "after": 8039
   },
   {
    "exchange": "undertone.com",
-   "before": 140,
-   "after": 145
+   "before": 145,
+   "after": 146
   },
   {
    "exchange": "video.unrulymedia.com",
-   "before": 1611,
-   "after": 1617
+   "before": 1617,
+   "after": 1620
   },
   {
    "exchange": "xandr.com",
-   "before": 1415,
-   "after": 1255
+   "before": 1255,
+   "after": 1192
+  },
+  {
+   "exchange": "yahoo.com",
+   "before": 364,
+   "after": 365
   }
  ]
 }
