@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-20",
  "coverage": "Publishers read OK: 61 of 64. Exchange sellers.json read OK: 40 of 43.",
  "errors": {
   "time.com": [
@@ -18,13 +18,13 @@
    "https://google.com/sellers.json: error (HTTP 404)",
    "https://www.google.com/sellers.json: error (HTTP 404)"
   ],
-  "adform.com": [
-   "https://adform.com/sellers.json: error (HTTP 403)",
-   "https://www.adform.com/sellers.json: error (HTTP 403)"
+  "yieldmo.com": [
+   "https://yieldmo.com/sellers.json: error (HTTP 202)",
+   "https://www.yieldmo.com/sellers.json: error (HTTP 202)"
   ],
   "rhythmone.com": [
-   "https://rhythmone.com/sellers.json: error (not valid JSON)",
-   "https://www.rhythmone.com/sellers.json: error (not valid JSON)"
+   "https://rhythmone.com/sellers.json: error (HTTP 404)",
+   "https://www.rhythmone.com/sellers.json: error (HTTP 404)"
   ]
  }
 }
