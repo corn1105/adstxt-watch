@@ -1,14 +1,10 @@
 {
- "date": "2026-12-20",
- "coverage": "Publishers read OK: 61 of 64. Exchange sellers.json read OK: 40 of 43.",
+ "date": "2026-12-27",
+ "coverage": "Publishers read OK: 62 of 64. Exchange sellers.json read OK: 42 of 44.",
  "errors": {
   "time.com": [
    "https://time.com/ads.txt: error (HTTP 406)",
    "https://www.time.com/ads.txt: error (HTTP 406)"
-  ],
-  "express.co.uk": [
-   "https://express.co.uk/ads.txt: error (HTTP 403)",
-   "https://www.express.co.uk/ads.txt: error (HTTP 403)"
   ],
   "which.co.uk": [
    "https://which.co.uk/ads.txt: error (HTTP 404)",
@@ -18,13 +14,9 @@
    "https://google.com/sellers.json: error (HTTP 404)",
    "https://www.google.com/sellers.json: error (HTTP 404)"
   ],
-  "yieldmo.com": [
-   "https://yieldmo.com/sellers.json: error (HTTP 202)",
-   "https://www.yieldmo.com/sellers.json: error (HTTP 202)"
-  ],
   "rhythmone.com": [
-   "https://rhythmone.com/sellers.json: error (HTTP 404)",
-   "https://www.rhythmone.com/sellers.json: error (HTTP 404)"
+   "https://rhythmone.com/sellers.json: error (not valid JSON)",
+   "https://www.rhythmone.com/sellers.json: error (not valid JSON)"
   ]
  }
 }
